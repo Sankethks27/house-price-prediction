@@ -335,7 +335,7 @@ model development.
 | 3 | Exploratory Data Analysis | Completed |
 | 4 | Feature Engineering | Completed |
 | 5 | Baseline Regression | Completed |
-| 6 | Advanced Regression | Pending |
+| 6 | Advanced Regression | Completed |
 | 7 | Hyperparameter Optimization | Pending |
 | 8 | Final Model Evaluation | Pending |
 | 9 | Application Deployment | Pending |
@@ -422,3 +422,85 @@ All reported model performance values are development
 cross-validation results. The internal holdout dataset
 remains reserved for final evaluation.
 <!-- DAY5_END -->
+
+<!-- DAY6_START -->
+## Day 6 ? Advanced Regression Models
+
+Implemented seven advanced regression algorithms
+using five-fold cross-validation.
+
+### Advanced Models Evaluated
+
+- Random Forest Regressor
+- Extra Trees Regressor
+- Gradient Boosting Regressor
+- HistGradientBoosting Regressor
+- XGBoost Regressor
+- LightGBM Regressor
+- CatBoost Regressor
+
+### Best Advanced Model
+
+| Metric | Result |
+|---|---:|
+| Model | CatBoost Regressor |
+| CV MAE | $14,570.18 |
+| CV RMSE | $25,784.48 |
+| CV RMSLE | 0.1191 |
+| CV R? | 0.8873 |
+| Improvement over baseline | 4.00% |
+
+### Best Overall Model
+
+| Metric | Result |
+|---|---:|
+| Model | CatBoost Regressor |
+| Model Type | Advanced |
+| CV MAE | $14,570.18 |
+| CV RMSE | $25,784.48 |
+| CV RMSLE | 0.1191 |
+| CV R? | 0.8873 |
+
+### Day 7 Shortlisted Models
+
+- CatBoost Regressor
+- Gradient Boosting Regressor
+- XGBoost Regressor
+
+### Key Achievements
+
+- Seven advanced regression algorithms.
+- Thirteen total regression models.
+- Thirty-five advanced cross-validation fits.
+- Seventy-five cumulative cross-validation fits.
+- Model stability and overfitting analysis.
+- Out-of-fold prediction diagnostics.
+- Permutation feature importance.
+- Reusable model artifacts.
+
+### Key Visualizations
+
+![Advanced RMSLE](images/56_advanced_rmsle_comparison.png)
+
+![Overall Leaderboard](images/59_overall_model_leaderboard.png)
+
+![Overfitting Analysis](images/61_advanced_overfitting_analysis.png)
+
+![Actual vs Predicted](images/63_advanced_actual_vs_predicted.png)
+
+![Feature Importance](images/66_advanced_feature_importance.png)
+
+### Documentation
+
+[Advanced Model Results](docs/advanced_model_results.md)
+
+[Day 6 Notebook](notebooks/06_advanced_regression.ipynb)
+
+### Evaluation Note
+
+All performance metrics are development
+cross-validation estimates.
+
+The internal holdout dataset remains reserved
+for final independent evaluation.
+<!-- DAY6_END -->

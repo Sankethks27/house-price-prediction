@@ -72,3 +72,20 @@ __pycache__/
 # Virtual environments
 .venv/
 venv/
+
+# Intermediate Day 6 model artifacts
+models/day6_*.joblib
+
+# Generated row-level predictions
+data/predictions/*.csv
+
+# CatBoost temporary files
+catboost_info/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/

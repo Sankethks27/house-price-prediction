@@ -155,6 +155,45 @@ All significant project changes will be documented here.
 - Original 79-predictor input schema.
 - Reusable Day 4 feature engineering pipeline.
 
+### Day 6 – Advanced Regression Models
+
+#### Added
+
+- Advanced regression modeling notebook.
+- Random Forest regression.
+- Extra Trees regression.
+- Gradient Boosting regression.
+- Histogram-based Gradient Boosting regression.
+- XGBoost regression.
+- LightGBM regression.
+- CatBoost regression.
+- Thirty-five advanced cross-validation fits.
+- Thirteen-model performance leaderboard.
+- Baseline versus advanced model comparison.
+- Model training time analysis.
+- Advanced model overfitting analysis.
+- Cross-validation stability analysis.
+- Out-of-fold prediction reports.
+- Residual diagnostics.
+- Permutation feature importance.
+- Three shortlisted models for optimization.
+- Four reusable model artifacts.
+- Eleven analytical visualizations.
+- Fourteen analytical and validation reports.
+- Three prediction files.
+- Twelve automated unit tests.
+- Advanced model results documentation.
+- Environment dependency lock file.
+
+#### Preserved
+
+- Original development and holdout separation.
+- Original 79-predictor schema.
+- Identical Day 5 cross-validation fold assignments.
+- Fold-specific feature preprocessing.
+- RMSLE as the primary model selection metric.
+
 #### Next
 
-- Day 6 advanced regression model development.
+- Day 7 hyperparameter optimization.
+- Voting and stacking ensemble experiments.

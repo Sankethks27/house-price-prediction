@@ -1,0 +1,52 @@
+{
+    "project": "House Price Prediction",
+    "project_number": 3,
+    "day": 6,
+    "stage": "Advanced Regression Models",
+    "dataset": {
+        "development_rows": 1168,
+        "original_predictors": 79,
+        "holdout_evaluated": false
+    },
+    "training": {
+        "baseline_models": 6,
+        "advanced_models": 7,
+        "total_models": 13,
+        "cv_folds": 5,
+        "advanced_cv_fits": 35,
+        "cumulative_cv_fits": 75,
+        "random_state": 42
+    },
+    "best_advanced_model": {
+        "name": "CatBoost Regressor",
+        "cv_mae": 14570.177765761464,
+        "cv_rmse": 25784.48036692119,
+        "cv_rmsle": 0.11909850318644385,
+        "cv_r2": 0.8872826411278993,
+        "rmsle_improvement_over_baseline": 4.003163679923112
+    },
+    "best_overall_model": {
+        "name": "CatBoost Regressor",
+        "cv_mae": 14570.177765761464,
+        "cv_rmse": 25784.48036692119,
+        "cv_rmsle": 0.11909850318644385,
+        "cv_r2": 0.8872826411278993,
+        "model_type": "Advanced"
+    },
+    "shortlisted_models": [
+        "CatBoost Regressor",
+        "Gradient Boosting Regressor",
+        "XGBoost Regressor"
+    ],
+    "deliverables": {
+        "analytical_csv_reports": 11,
+        "visualizations": 11,
+        "prediction_files": 3,
+        "model_artifacts": 4
+    },
+    "validation": {
+        "passed_checks": 43,
+        "total_checks": 43
+    },
+    "status": "Completed"
+}
