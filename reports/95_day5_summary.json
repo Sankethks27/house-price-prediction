@@ -1,0 +1,39 @@
+{
+    "project": "House Price Prediction",
+    "project_number": 3,
+    "day": 5,
+    "stage": "Baseline Regression Models",
+    "dataset": {
+        "development_rows": 1168,
+        "original_predictors": 79,
+        "holdout_evaluated": false
+    },
+    "training": {
+        "baseline_models": 6,
+        "cv_folds": 5,
+        "baseline_cv_fits": 30,
+        "total_cv_fits": 40,
+        "random_state": 42
+    },
+    "best_baseline_model": {
+        "name": "ElasticNet Regression",
+        "cv_mae": 15014.097596670157,
+        "cv_mse": 976918410.8240128,
+        "cv_rmse": 29568.041614463476,
+        "cv_rmsle": 0.12406502938215627,
+        "cv_r2": 0.8417054418461033,
+        "rmsle_improvement_over_dummy": 68.81741945802759
+    },
+    "deliverables": {
+        "analytical_reports": 12,
+        "visualizations": 11,
+        "prediction_files": 3,
+        "model_artifacts": 2,
+        "reusable_source_modules": 2
+    },
+    "validation": {
+        "passed_checks": 35,
+        "total_checks": 35
+    },
+    "status": "Completed"
+}

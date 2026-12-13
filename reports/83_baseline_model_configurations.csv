@@ -1,0 +1,7 @@
+Model,Estimator,Parameters,LogTarget,EngineeredFeatures
+Dummy Regressor,DummyRegressor,"{""constant"": null, ""quantile"": null, ""strategy"": ""mean""}",False,False
+Linear Regression,LinearRegression,"{""copy_X"": true, ""fit_intercept"": true, ""n_jobs"": null, ""positive"": false, ""tol"": 1e-06}",True,True
+Ridge Regression,Ridge,"{""alpha"": 10.0, ""copy_X"": true, ""fit_intercept"": true, ""max_iter"": null, ""positive"": false, ""random_state"": null, ""solver"": ""auto"", ""tol"": 0.0001}",True,True
+Lasso Regression,Lasso,"{""alpha"": 0.001, ""copy_X"": true, ""fit_intercept"": true, ""max_iter"": 50000, ""positive"": false, ""precompute"": false, ""random_state"": null, ""selection"": ""cyclic"", ""tol"": 0.0001, ""warm_start"": false}",True,True
+ElasticNet Regression,ElasticNet,"{""alpha"": 0.001, ""copy_X"": true, ""fit_intercept"": true, ""l1_ratio"": 0.5, ""max_iter"": 50000, ""positive"": false, ""precompute"": false, ""random_state"": 42, ""selection"": ""cyclic"", ""tol"": 0.0001, ""warm_start"": false}",True,True
+Decision Tree Regressor,DecisionTreeRegressor,"{""categorical_features"": null, ""ccp_alpha"": 0.0, ""criterion"": ""squared_error"", ""max_depth"": 8, ""max_features"": null, ""max_leaf_nodes"": null, ""min_impurity_decrease"": 0.0, ""min_samples_leaf"": 5, ""min_samples_split"": 2, ""min_weight_fraction_leaf"": 0.0, ""monotonic_cst"": null, ""random_state"": 42, ""splitter"": ""best""}",True,True

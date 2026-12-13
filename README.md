@@ -334,7 +334,7 @@ model development.
 | 2 | Data Cleaning | Completed |
 | 3 | Exploratory Data Analysis | Completed |
 | 4 | Feature Engineering | Completed |
-| 5 | Baseline Regression | Pending |
+| 5 | Baseline Regression | Completed |
 | 6 | Advanced Regression | Pending |
 | 7 | Hyperparameter Optimization | Pending |
 | 8 | Final Model Evaluation | Pending |
@@ -360,3 +360,65 @@ This project is intended for educational and professional
 portfolio demonstration purposes. Predictions should not
 be used as professional property valuations without
 additional validation.
+
+<!-- DAY5_START -->
+## Day 5 ? Baseline Regression Models
+
+Implemented six baseline regression algorithms using
+five-fold cross-validation and fold-specific preprocessing.
+
+### Models Evaluated
+
+- Dummy Regressor
+- Linear Regression
+- Ridge Regression
+- Lasso Regression
+- ElasticNet Regression
+- Decision Tree Regressor
+
+### Best Baseline Model
+
+| Metric | Result |
+|---|---:|
+| Model | ElasticNet Regression |
+| CV MAE | $15,014.10 |
+| CV RMSE | $29,568.04 |
+| CV RMSLE | 0.1241 |
+| CV R? | 0.8417 |
+| RMSLE Improvement over Dummy | 68.82% |
+
+### Model Development
+
+- Six baseline regression models.
+- Five-fold cross-validation.
+- Thirty baseline cross-validation fits.
+- Ten controlled experiment fits.
+- Out-of-fold prediction analysis.
+- Residual and prediction error analysis.
+- Reusable regression training utilities.
+- Complete saved baseline model pipeline.
+
+### Key Visualizations
+
+![RMSLE Comparison](images/46_baseline_rmsle_comparison.png)
+
+![RMSE Comparison](images/47_baseline_rmse_comparison.png)
+
+![Training vs Validation](images/49_training_validation_comparison.png)
+
+![Actual vs Predicted](images/53_actual_vs_predicted_prices.png)
+
+![Residual Diagnostics](images/54_residual_diagnostics.png)
+
+### Documentation
+
+[Baseline Model Results](docs/baseline_model_results.md)
+
+[Day 5 Notebook](notebooks/05_baseline_regression.ipynb)
+
+### Evaluation Note
+
+All reported model performance values are development
+cross-validation results. The internal holdout dataset
+remains reserved for final evaluation.
+<!-- DAY5_END -->

@@ -120,6 +120,41 @@ All significant project changes will be documented here.
 - Development and holdout separation.
 - All original property records.
 
+### Day 5 – Baseline Regression Models
+
+#### Added
+
+- Baseline regression modeling notebook.
+- Six baseline regression algorithms.
+- Five-fold cross-validation framework.
+- Thirty baseline cross-validation fits.
+- Ten controlled experiment fits.
+- Reusable regression evaluation module.
+- Reusable model training module.
+- MAE, MSE, RMSE, RMSLE and R² evaluation.
+- Model performance leaderboard.
+- Training versus validation comparison.
+- Cross-validation stability analysis.
+- Target transformation experiment.
+- Engineered feature contribution experiment.
+- Out-of-fold predictions.
+- Residual diagnostics.
+- Largest prediction error analysis.
+- Best baseline model artifact.
+- Baseline model configuration artifact.
+- Eleven analytical visualizations.
+- Fifteen analytical and validation reports.
+- Three prediction files.
+- Ten automated regression unit tests.
+- Baseline model results documentation.
+
+#### Preserved
+
+- Original development and holdout separation.
+- Original target values.
+- Original 79-predictor input schema.
+- Reusable Day 4 feature engineering pipeline.
+
 #### Next
 
-- Day 5 baseline regression model development.
+- Day 6 advanced regression model development.

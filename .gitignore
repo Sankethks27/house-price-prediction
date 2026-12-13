@@ -58,3 +58,17 @@ __pycache__/
 # Virtual environments
 .venv/
 venv/
+
+# Generated row-level predictions
+data/predictions/*.csv
+
+# Intermediate Day 5 model artifacts
+models/day5_*.joblib
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/

@@ -1,0 +1,2 @@
+Model,MeanResidual,MedianResidual,ResidualStd,MaximumAbsoluteError,MedianAbsoluteError,MeanAbsolutePercentageError,Underpredictions,Overpredictions
+ElasticNet Regression,1346.2041598117644,932.8091333141929,31255.419126179553,595198.3606204201,9536.890342709055,8.474398622375634,614,554
