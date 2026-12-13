@@ -47,3 +47,14 @@ htmlcov/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Generated feature datasets
+data/features/*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/

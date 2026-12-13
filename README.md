@@ -238,6 +238,94 @@ The internal holdout and competition test
 datasets remain separate from exploratory
 feature selection and transformation decisions.
 
+## Day 4 – Advanced Feature Engineering
+
+Implemented reusable feature engineering and
+machine learning preprocessing pipelines
+for residential property price prediction.
+
+### Engineered Feature Groups
+
+| Feature Group | Features Created |
+|---|---:|
+| Property Size | 5 |
+| Property Age and Renovation | 5 |
+| Bathrooms and Rooms | 5 |
+| Amenity Indicators | 7 |
+| Ordinal Quality Scores | 10 |
+| Interaction Features | 5 |
+| Ratio Features | 3 |
+| Total | 40 |
+
+### Feature Engineering Results
+
+| Metric | Result |
+|---|---:|
+| Original Predictors | 79 |
+| Engineered Features | 40 |
+| Total Predictors | 119 |
+| Numerical Predictors | 74 |
+| Categorical Predictors | 45 |
+| Development Records | 1,168 |
+| Holdout Records | 292 |
+| Competition Records | 1,459 |
+| Analytical Visualizations | 8 |
+| Final Validation Checks | 30/30 |
+| Automated Unit Tests | 10/10 |
+
+### Preprocessing Pipelines
+
+Two reusable preprocessing configurations
+were implemented:
+
+- Linear regression preprocessing.
+- Tree-based regression preprocessing.
+
+Both configurations support missing-value
+handling, categorical encoding, rare-category
+grouping and unseen category handling.
+
+### Key Visualizations
+
+#### Engineered Feature Groups
+
+![Engineered Features](images/37_engineered_feature_groups.png)
+
+#### Engineered Feature Correlations
+
+![Engineered Correlations](images/41_engineered_target_correlations.png)
+
+#### Original vs Engineered Features
+
+![Feature Comparison](images/42_original_engineered_comparison.png)
+
+#### Skewness Transformation
+
+![Skewness Transformation](images/43_skewness_transformation_comparison.png)
+
+### Reusable Source Code
+
+- [Feature Engineering Module](src/feature_engineering.py)
+- [Preprocessing Module](src/preprocessing.py)
+- [Automated Tests](tests/test_feature_engineering.py)
+
+### Documentation
+
+[Feature Engineering Strategy](docs/feature_engineering_strategy.md)
+
+### Notebook
+
+[Day 4 – Advanced Feature Engineering](notebooks/04_feature_engineering.ipynb)
+
+### Data Leakage Prevention
+
+Deterministic feature engineering preserves
+dataset separation.
+
+Learned preprocessing will be fitted independently
+within each cross-validation training fold during
+model development.
+
 ## Project Progress
 
 | Day | Stage | Status |
@@ -245,7 +333,7 @@ feature selection and transformation decisions.
 | 1 | Data Understanding | Completed |
 | 2 | Data Cleaning | Completed |
 | 3 | Exploratory Data Analysis | Completed |
-| 4 | Feature Engineering | Pending |
+| 4 | Feature Engineering | Completed |
 | 5 | Baseline Regression | Pending |
 | 6 | Advanced Regression | Pending |
 | 7 | Hyperparameter Optimization | Pending |

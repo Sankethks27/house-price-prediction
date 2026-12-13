@@ -85,6 +85,41 @@ All significant project changes will be documented here.
 - Original SalePrice values.
 - Internal holdout isolation.
 
+### Day 4 – Advanced Feature Engineering
+
+#### Added
+
+- Advanced feature engineering notebook.
+- 40 deterministic engineered property features.
+- Combined property area measurements.
+- Property age and renovation features.
+- Bathroom and room-related features.
+- Binary amenity indicators.
+- Ordinal property quality scores.
+- Interaction and ratio features.
+- Reusable feature engineering module.
+- Reusable preprocessing module.
+- Linear model preprocessing pipeline.
+- Tree model preprocessing pipeline.
+- Training-fitted skewness transformations.
+- Rare-category grouping.
+- Unknown-category handling.
+- Engineered feature schema.
+- Seven engineered dataset and identifier files.
+- Two diagnostic preprocessing artifacts.
+- Eight analytical visualizations.
+- Fourteen analytical CSV reports.
+- Automated feature engineering unit tests.
+- Feature engineering strategy documentation.
+- Final Day 4 validation report.
+
+#### Preserved
+
+- All 79 original predictors.
+- Original SalePrice values.
+- Development and holdout separation.
+- All original property records.
+
 #### Next
 
-- Day 4 advanced feature engineering.
+- Day 5 baseline regression model development.

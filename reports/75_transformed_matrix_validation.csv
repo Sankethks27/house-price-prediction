@@ -1,0 +1,7 @@
+Dataset,Rows,Features,MissingValues,InfiniteValues,AllFinite
+Linear Development,1168,312,0,0,True
+Linear Holdout,292,312,0,0,True
+Linear Competition,1459,312,0,0,True
+Tree Development,1168,312,0,0,True
+Tree Holdout,292,312,0,0,True
+Tree Competition,1459,312,0,0,True

@@ -1,0 +1,41 @@
+Feature,FeatureGroup,DataType,TransformationType,UsesTarget
+TotalSF,Property Size,float64,Deterministic,False
+TotalAboveGroundSF,Property Size,float64,Deterministic,False
+TotalPorchSF,Property Size,float64,Deterministic,False
+TotalOutdoorSF,Property Size,float64,Deterministic,False
+TotalPropertySF,Property Size,float64,Deterministic,False
+HouseAge,Property Age,float64,Deterministic,False
+YearsSinceRemodel,Property Age,float64,Deterministic,False
+IsRemodeled,Property Age,int64,Deterministic,False
+IsNewHouse,Property Age,int64,Deterministic,False
+RemodelAge,Property Age,float64,Deterministic,False
+TotalBathrooms,Bathrooms and Rooms,float64,Deterministic,False
+TotalFullBathrooms,Bathrooms and Rooms,float64,Deterministic,False
+TotalHalfBathrooms,Bathrooms and Rooms,float64,Deterministic,False
+RoomsPerBedroom,Bathrooms and Rooms,float64,Deterministic,False
+LivingAreaPerRoom,Bathrooms and Rooms,float64,Deterministic,False
+HasGarage,Amenities,int64,Deterministic,False
+HasBasement,Amenities,int64,Deterministic,False
+HasFireplace,Amenities,int64,Deterministic,False
+HasPool,Amenities,int64,Deterministic,False
+HasSecondFloor,Amenities,int64,Deterministic,False
+HasWoodDeck,Amenities,int64,Deterministic,False
+HasPorch,Amenities,int64,Deterministic,False
+ExterQualScore,Ordinal Quality,float64,Deterministic,False
+ExterCondScore,Ordinal Quality,float64,Deterministic,False
+BsmtQualScore,Ordinal Quality,float64,Deterministic,False
+BsmtCondScore,Ordinal Quality,float64,Deterministic,False
+HeatingQCScore,Ordinal Quality,float64,Deterministic,False
+KitchenQualScore,Ordinal Quality,float64,Deterministic,False
+FireplaceQuScore,Ordinal Quality,float64,Deterministic,False
+GarageQualScore,Ordinal Quality,float64,Deterministic,False
+GarageCondScore,Ordinal Quality,float64,Deterministic,False
+PoolQCScore,Ordinal Quality,float64,Deterministic,False
+QualityAreaInteraction,Interactions,float64,Deterministic,False
+QualityTotalSFInteraction,Interactions,float64,Deterministic,False
+QualityConditionInteraction,Interactions,float64,Deterministic,False
+GarageQualityInteraction,Interactions,float64,Deterministic,False
+KitchenQualityAreaInteraction,Interactions,float64,Deterministic,False
+LivingAreaLotRatio,Ratios,float64,Deterministic,False
+GarageAreaPerCar,Ratios,float64,Deterministic,False
+BasementAreaRatio,Ratios,float64,Deterministic,False

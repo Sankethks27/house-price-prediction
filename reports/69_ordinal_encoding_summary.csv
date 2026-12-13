@@ -1,0 +1,11 @@
+OriginalFeature,EncodedFeature,MinimumScore,MaximumScore,MeanScore,MissingScores
+ExterQual,ExterQualScore,2.0,5.0,3.3946917808219177,0
+ExterCond,ExterCondScore,1.0,5.0,3.087328767123288,0
+BsmtQual,BsmtQualScore,0.0,5.0,3.4914383561643834,0
+BsmtCond,BsmtCondScore,0.0,4.0,2.940068493150685,0
+HeatingQC,HeatingQCScore,1.0,5.0,4.127568493150685,0
+KitchenQual,KitchenQualScore,2.0,5.0,3.506849315068493,0
+FireplaceQu,FireplaceQuScore,0.0,5.0,1.841609589041096,0
+GarageQual,GarageQualScore,0.0,5.0,2.8176369863013697,0
+GarageCond,GarageCondScore,0.0,5.0,2.815068493150685,0
+PoolQC,PoolQCScore,0.0,5.0,0.018835616438356163,0

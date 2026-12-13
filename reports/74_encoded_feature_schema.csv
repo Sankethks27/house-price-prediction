@@ -1,0 +1,313 @@
+FeatureIndex,EncodedFeature,FeatureType
+1,numeric__LotFrontage,Numerical
+2,numeric__LotArea,Numerical
+3,numeric__OverallQual,Numerical
+4,numeric__OverallCond,Numerical
+5,numeric__YearBuilt,Numerical
+6,numeric__YearRemodAdd,Numerical
+7,numeric__MasVnrArea,Numerical
+8,numeric__BsmtFinSF1,Numerical
+9,numeric__BsmtFinSF2,Numerical
+10,numeric__BsmtUnfSF,Numerical
+11,numeric__TotalBsmtSF,Numerical
+12,numeric__1stFlrSF,Numerical
+13,numeric__2ndFlrSF,Numerical
+14,numeric__LowQualFinSF,Numerical
+15,numeric__GrLivArea,Numerical
+16,numeric__BsmtFullBath,Numerical
+17,numeric__BsmtHalfBath,Numerical
+18,numeric__FullBath,Numerical
+19,numeric__HalfBath,Numerical
+20,numeric__BedroomAbvGr,Numerical
+21,numeric__KitchenAbvGr,Numerical
+22,numeric__TotRmsAbvGrd,Numerical
+23,numeric__Fireplaces,Numerical
+24,numeric__GarageYrBlt,Numerical
+25,numeric__GarageCars,Numerical
+26,numeric__GarageArea,Numerical
+27,numeric__WoodDeckSF,Numerical
+28,numeric__OpenPorchSF,Numerical
+29,numeric__EnclosedPorch,Numerical
+30,numeric__3SsnPorch,Numerical
+31,numeric__ScreenPorch,Numerical
+32,numeric__PoolArea,Numerical
+33,numeric__MiscVal,Numerical
+34,numeric__YrSold,Numerical
+35,numeric__TotalSF,Numerical
+36,numeric__TotalAboveGroundSF,Numerical
+37,numeric__TotalPorchSF,Numerical
+38,numeric__TotalOutdoorSF,Numerical
+39,numeric__TotalPropertySF,Numerical
+40,numeric__HouseAge,Numerical
+41,numeric__YearsSinceRemodel,Numerical
+42,numeric__IsRemodeled,Numerical
+43,numeric__IsNewHouse,Numerical
+44,numeric__RemodelAge,Numerical
+45,numeric__TotalBathrooms,Numerical
+46,numeric__TotalFullBathrooms,Numerical
+47,numeric__TotalHalfBathrooms,Numerical
+48,numeric__RoomsPerBedroom,Numerical
+49,numeric__LivingAreaPerRoom,Numerical
+50,numeric__HasGarage,Numerical
+51,numeric__HasBasement,Numerical
+52,numeric__HasFireplace,Numerical
+53,numeric__HasPool,Numerical
+54,numeric__HasSecondFloor,Numerical
+55,numeric__HasWoodDeck,Numerical
+56,numeric__HasPorch,Numerical
+57,numeric__ExterQualScore,Numerical
+58,numeric__ExterCondScore,Numerical
+59,numeric__BsmtQualScore,Numerical
+60,numeric__BsmtCondScore,Numerical
+61,numeric__HeatingQCScore,Numerical
+62,numeric__KitchenQualScore,Numerical
+63,numeric__FireplaceQuScore,Numerical
+64,numeric__GarageQualScore,Numerical
+65,numeric__GarageCondScore,Numerical
+66,numeric__PoolQCScore,Numerical
+67,numeric__QualityAreaInteraction,Numerical
+68,numeric__QualityTotalSFInteraction,Numerical
+69,numeric__QualityConditionInteraction,Numerical
+70,numeric__GarageQualityInteraction,Numerical
+71,numeric__KitchenQualityAreaInteraction,Numerical
+72,numeric__LivingAreaLotRatio,Numerical
+73,numeric__GarageAreaPerCar,Numerical
+74,numeric__BasementAreaRatio,Numerical
+75,categorical__MSSubClass_120,One-Hot Encoded
+76,categorical__MSSubClass_160,One-Hot Encoded
+77,categorical__MSSubClass_190,One-Hot Encoded
+78,categorical__MSSubClass_20,One-Hot Encoded
+79,categorical__MSSubClass_30,One-Hot Encoded
+80,categorical__MSSubClass_50,One-Hot Encoded
+81,categorical__MSSubClass_60,One-Hot Encoded
+82,categorical__MSSubClass_70,One-Hot Encoded
+83,categorical__MSSubClass_75,One-Hot Encoded
+84,categorical__MSSubClass_80,One-Hot Encoded
+85,categorical__MSSubClass_85,One-Hot Encoded
+86,categorical__MSSubClass_90,One-Hot Encoded
+87,categorical__MSSubClass_infrequent_sklearn,One-Hot Encoded
+88,categorical__MSZoning_FV,One-Hot Encoded
+89,categorical__MSZoning_RH,One-Hot Encoded
+90,categorical__MSZoning_RL,One-Hot Encoded
+91,categorical__MSZoning_RM,One-Hot Encoded
+92,categorical__MSZoning_infrequent_sklearn,One-Hot Encoded
+93,categorical__Street_Pave,One-Hot Encoded
+94,categorical__Street_infrequent_sklearn,One-Hot Encoded
+95,categorical__Alley_Absent,One-Hot Encoded
+96,categorical__Alley_Grvl,One-Hot Encoded
+97,categorical__Alley_Pave,One-Hot Encoded
+98,categorical__LotShape_IR1,One-Hot Encoded
+99,categorical__LotShape_IR2,One-Hot Encoded
+100,categorical__LotShape_Reg,One-Hot Encoded
+101,categorical__LotShape_infrequent_sklearn,One-Hot Encoded
+102,categorical__LandContour_Bnk,One-Hot Encoded
+103,categorical__LandContour_HLS,One-Hot Encoded
+104,categorical__LandContour_Low,One-Hot Encoded
+105,categorical__LandContour_Lvl,One-Hot Encoded
+106,categorical__Utilities_AllPub,One-Hot Encoded
+107,categorical__Utilities_infrequent_sklearn,One-Hot Encoded
+108,categorical__LotConfig_Corner,One-Hot Encoded
+109,categorical__LotConfig_CulDSac,One-Hot Encoded
+110,categorical__LotConfig_FR2,One-Hot Encoded
+111,categorical__LotConfig_Inside,One-Hot Encoded
+112,categorical__LotConfig_infrequent_sklearn,One-Hot Encoded
+113,categorical__LandSlope_Gtl,One-Hot Encoded
+114,categorical__LandSlope_Mod,One-Hot Encoded
+115,categorical__LandSlope_infrequent_sklearn,One-Hot Encoded
+116,categorical__Neighborhood_Blmngtn,One-Hot Encoded
+117,categorical__Neighborhood_BrDale,One-Hot Encoded
+118,categorical__Neighborhood_BrkSide,One-Hot Encoded
+119,categorical__Neighborhood_ClearCr,One-Hot Encoded
+120,categorical__Neighborhood_CollgCr,One-Hot Encoded
+121,categorical__Neighborhood_Crawfor,One-Hot Encoded
+122,categorical__Neighborhood_Edwards,One-Hot Encoded
+123,categorical__Neighborhood_Gilbert,One-Hot Encoded
+124,categorical__Neighborhood_IDOTRR,One-Hot Encoded
+125,categorical__Neighborhood_Mitchel,One-Hot Encoded
+126,categorical__Neighborhood_NAmes,One-Hot Encoded
+127,categorical__Neighborhood_NWAmes,One-Hot Encoded
+128,categorical__Neighborhood_NoRidge,One-Hot Encoded
+129,categorical__Neighborhood_NridgHt,One-Hot Encoded
+130,categorical__Neighborhood_OldTown,One-Hot Encoded
+131,categorical__Neighborhood_SWISU,One-Hot Encoded
+132,categorical__Neighborhood_Sawyer,One-Hot Encoded
+133,categorical__Neighborhood_SawyerW,One-Hot Encoded
+134,categorical__Neighborhood_Somerst,One-Hot Encoded
+135,categorical__Neighborhood_StoneBr,One-Hot Encoded
+136,categorical__Neighborhood_Timber,One-Hot Encoded
+137,categorical__Neighborhood_infrequent_sklearn,One-Hot Encoded
+138,categorical__Condition1_Artery,One-Hot Encoded
+139,categorical__Condition1_Feedr,One-Hot Encoded
+140,categorical__Condition1_Norm,One-Hot Encoded
+141,categorical__Condition1_PosN,One-Hot Encoded
+142,categorical__Condition1_RRAn,One-Hot Encoded
+143,categorical__Condition1_infrequent_sklearn,One-Hot Encoded
+144,categorical__Condition2_Norm,One-Hot Encoded
+145,categorical__Condition2_infrequent_sklearn,One-Hot Encoded
+146,categorical__BldgType_1Fam,One-Hot Encoded
+147,categorical__BldgType_2fmCon,One-Hot Encoded
+148,categorical__BldgType_Duplex,One-Hot Encoded
+149,categorical__BldgType_Twnhs,One-Hot Encoded
+150,categorical__BldgType_TwnhsE,One-Hot Encoded
+151,categorical__HouseStyle_1.5Fin,One-Hot Encoded
+152,categorical__HouseStyle_1.5Unf,One-Hot Encoded
+153,categorical__HouseStyle_1Story,One-Hot Encoded
+154,categorical__HouseStyle_2Story,One-Hot Encoded
+155,categorical__HouseStyle_SFoyer,One-Hot Encoded
+156,categorical__HouseStyle_SLvl,One-Hot Encoded
+157,categorical__HouseStyle_infrequent_sklearn,One-Hot Encoded
+158,categorical__RoofStyle_Gable,One-Hot Encoded
+159,categorical__RoofStyle_Hip,One-Hot Encoded
+160,categorical__RoofStyle_infrequent_sklearn,One-Hot Encoded
+161,categorical__RoofMatl_CompShg,One-Hot Encoded
+162,categorical__RoofMatl_infrequent_sklearn,One-Hot Encoded
+163,categorical__Exterior1st_AsbShng,One-Hot Encoded
+164,categorical__Exterior1st_BrkFace,One-Hot Encoded
+165,categorical__Exterior1st_CemntBd,One-Hot Encoded
+166,categorical__Exterior1st_HdBoard,One-Hot Encoded
+167,categorical__Exterior1st_MetalSd,One-Hot Encoded
+168,categorical__Exterior1st_Plywood,One-Hot Encoded
+169,categorical__Exterior1st_Stucco,One-Hot Encoded
+170,categorical__Exterior1st_VinylSd,One-Hot Encoded
+171,categorical__Exterior1st_Wd Sdng,One-Hot Encoded
+172,categorical__Exterior1st_WdShing,One-Hot Encoded
+173,categorical__Exterior1st_infrequent_sklearn,One-Hot Encoded
+174,categorical__Exterior2nd_AsbShng,One-Hot Encoded
+175,categorical__Exterior2nd_BrkFace,One-Hot Encoded
+176,categorical__Exterior2nd_CmentBd,One-Hot Encoded
+177,categorical__Exterior2nd_HdBoard,One-Hot Encoded
+178,categorical__Exterior2nd_MetalSd,One-Hot Encoded
+179,categorical__Exterior2nd_Plywood,One-Hot Encoded
+180,categorical__Exterior2nd_Stucco,One-Hot Encoded
+181,categorical__Exterior2nd_VinylSd,One-Hot Encoded
+182,categorical__Exterior2nd_Wd Sdng,One-Hot Encoded
+183,categorical__Exterior2nd_Wd Shng,One-Hot Encoded
+184,categorical__Exterior2nd_infrequent_sklearn,One-Hot Encoded
+185,categorical__MasVnrType_Absent,One-Hot Encoded
+186,categorical__MasVnrType_BrkCmn,One-Hot Encoded
+187,categorical__MasVnrType_BrkFace,One-Hot Encoded
+188,categorical__MasVnrType_Stone,One-Hot Encoded
+189,categorical__ExterQual_Ex,One-Hot Encoded
+190,categorical__ExterQual_Gd,One-Hot Encoded
+191,categorical__ExterQual_TA,One-Hot Encoded
+192,categorical__ExterQual_infrequent_sklearn,One-Hot Encoded
+193,categorical__ExterCond_Fa,One-Hot Encoded
+194,categorical__ExterCond_Gd,One-Hot Encoded
+195,categorical__ExterCond_TA,One-Hot Encoded
+196,categorical__ExterCond_infrequent_sklearn,One-Hot Encoded
+197,categorical__Foundation_BrkTil,One-Hot Encoded
+198,categorical__Foundation_CBlock,One-Hot Encoded
+199,categorical__Foundation_PConc,One-Hot Encoded
+200,categorical__Foundation_Slab,One-Hot Encoded
+201,categorical__Foundation_infrequent_sklearn,One-Hot Encoded
+202,categorical__BsmtQual_Absent,One-Hot Encoded
+203,categorical__BsmtQual_Ex,One-Hot Encoded
+204,categorical__BsmtQual_Fa,One-Hot Encoded
+205,categorical__BsmtQual_Gd,One-Hot Encoded
+206,categorical__BsmtQual_TA,One-Hot Encoded
+207,categorical__BsmtCond_Absent,One-Hot Encoded
+208,categorical__BsmtCond_Fa,One-Hot Encoded
+209,categorical__BsmtCond_Gd,One-Hot Encoded
+210,categorical__BsmtCond_TA,One-Hot Encoded
+211,categorical__BsmtCond_infrequent_sklearn,One-Hot Encoded
+212,categorical__BsmtExposure_Absent,One-Hot Encoded
+213,categorical__BsmtExposure_Av,One-Hot Encoded
+214,categorical__BsmtExposure_Gd,One-Hot Encoded
+215,categorical__BsmtExposure_Mn,One-Hot Encoded
+216,categorical__BsmtExposure_No,One-Hot Encoded
+217,categorical__BsmtFinType1_ALQ,One-Hot Encoded
+218,categorical__BsmtFinType1_Absent,One-Hot Encoded
+219,categorical__BsmtFinType1_BLQ,One-Hot Encoded
+220,categorical__BsmtFinType1_GLQ,One-Hot Encoded
+221,categorical__BsmtFinType1_LwQ,One-Hot Encoded
+222,categorical__BsmtFinType1_Rec,One-Hot Encoded
+223,categorical__BsmtFinType1_Unf,One-Hot Encoded
+224,categorical__BsmtFinType2_ALQ,One-Hot Encoded
+225,categorical__BsmtFinType2_Absent,One-Hot Encoded
+226,categorical__BsmtFinType2_BLQ,One-Hot Encoded
+227,categorical__BsmtFinType2_LwQ,One-Hot Encoded
+228,categorical__BsmtFinType2_Rec,One-Hot Encoded
+229,categorical__BsmtFinType2_Unf,One-Hot Encoded
+230,categorical__BsmtFinType2_infrequent_sklearn,One-Hot Encoded
+231,categorical__Heating_GasA,One-Hot Encoded
+232,categorical__Heating_GasW,One-Hot Encoded
+233,categorical__Heating_infrequent_sklearn,One-Hot Encoded
+234,categorical__HeatingQC_Ex,One-Hot Encoded
+235,categorical__HeatingQC_Fa,One-Hot Encoded
+236,categorical__HeatingQC_Gd,One-Hot Encoded
+237,categorical__HeatingQC_TA,One-Hot Encoded
+238,categorical__HeatingQC_infrequent_sklearn,One-Hot Encoded
+239,categorical__CentralAir_N,One-Hot Encoded
+240,categorical__CentralAir_Y,One-Hot Encoded
+241,categorical__Electrical_FuseA,One-Hot Encoded
+242,categorical__Electrical_FuseF,One-Hot Encoded
+243,categorical__Electrical_SBrkr,One-Hot Encoded
+244,categorical__Electrical_infrequent_sklearn,One-Hot Encoded
+245,categorical__KitchenQual_Ex,One-Hot Encoded
+246,categorical__KitchenQual_Fa,One-Hot Encoded
+247,categorical__KitchenQual_Gd,One-Hot Encoded
+248,categorical__KitchenQual_TA,One-Hot Encoded
+249,categorical__Functional_Min1,One-Hot Encoded
+250,categorical__Functional_Min2,One-Hot Encoded
+251,categorical__Functional_Mod,One-Hot Encoded
+252,categorical__Functional_Typ,One-Hot Encoded
+253,categorical__Functional_infrequent_sklearn,One-Hot Encoded
+254,categorical__FireplaceQu_Absent,One-Hot Encoded
+255,categorical__FireplaceQu_Ex,One-Hot Encoded
+256,categorical__FireplaceQu_Fa,One-Hot Encoded
+257,categorical__FireplaceQu_Gd,One-Hot Encoded
+258,categorical__FireplaceQu_Po,One-Hot Encoded
+259,categorical__FireplaceQu_TA,One-Hot Encoded
+260,categorical__GarageType_Absent,One-Hot Encoded
+261,categorical__GarageType_Attchd,One-Hot Encoded
+262,categorical__GarageType_Basment,One-Hot Encoded
+263,categorical__GarageType_BuiltIn,One-Hot Encoded
+264,categorical__GarageType_Detchd,One-Hot Encoded
+265,categorical__GarageType_infrequent_sklearn,One-Hot Encoded
+266,categorical__GarageFinish_Absent,One-Hot Encoded
+267,categorical__GarageFinish_Fin,One-Hot Encoded
+268,categorical__GarageFinish_RFn,One-Hot Encoded
+269,categorical__GarageFinish_Unf,One-Hot Encoded
+270,categorical__GarageQual_Absent,One-Hot Encoded
+271,categorical__GarageQual_Fa,One-Hot Encoded
+272,categorical__GarageQual_Gd,One-Hot Encoded
+273,categorical__GarageQual_TA,One-Hot Encoded
+274,categorical__GarageQual_infrequent_sklearn,One-Hot Encoded
+275,categorical__GarageCond_Absent,One-Hot Encoded
+276,categorical__GarageCond_Fa,One-Hot Encoded
+277,categorical__GarageCond_TA,One-Hot Encoded
+278,categorical__GarageCond_infrequent_sklearn,One-Hot Encoded
+279,categorical__PavedDrive_N,One-Hot Encoded
+280,categorical__PavedDrive_P,One-Hot Encoded
+281,categorical__PavedDrive_Y,One-Hot Encoded
+282,categorical__PoolQC_Absent,One-Hot Encoded
+283,categorical__PoolQC_infrequent_sklearn,One-Hot Encoded
+284,categorical__Fence_Absent,One-Hot Encoded
+285,categorical__Fence_GdPrv,One-Hot Encoded
+286,categorical__Fence_GdWo,One-Hot Encoded
+287,categorical__Fence_MnPrv,One-Hot Encoded
+288,categorical__Fence_infrequent_sklearn,One-Hot Encoded
+289,categorical__MiscFeature_Absent,One-Hot Encoded
+290,categorical__MiscFeature_Shed,One-Hot Encoded
+291,categorical__MiscFeature_infrequent_sklearn,One-Hot Encoded
+292,categorical__MoSold_1,One-Hot Encoded
+293,categorical__MoSold_10,One-Hot Encoded
+294,categorical__MoSold_11,One-Hot Encoded
+295,categorical__MoSold_12,One-Hot Encoded
+296,categorical__MoSold_2,One-Hot Encoded
+297,categorical__MoSold_3,One-Hot Encoded
+298,categorical__MoSold_4,One-Hot Encoded
+299,categorical__MoSold_5,One-Hot Encoded
+300,categorical__MoSold_6,One-Hot Encoded
+301,categorical__MoSold_7,One-Hot Encoded
+302,categorical__MoSold_8,One-Hot Encoded
+303,categorical__MoSold_9,One-Hot Encoded
+304,categorical__SaleType_COD,One-Hot Encoded
+305,categorical__SaleType_New,One-Hot Encoded
+306,categorical__SaleType_WD,One-Hot Encoded
+307,categorical__SaleType_infrequent_sklearn,One-Hot Encoded
+308,categorical__SaleCondition_Abnorml,One-Hot Encoded
+309,categorical__SaleCondition_Family,One-Hot Encoded
+310,categorical__SaleCondition_Normal,One-Hot Encoded
+311,categorical__SaleCondition_Partial,One-Hot Encoded
+312,categorical__SaleCondition_infrequent_sklearn,One-Hot Encoded
