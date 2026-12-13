@@ -52,6 +52,39 @@ All significant project changes will be documented here.
 - All 79 original predictor features.
 - Original SalePrice target values.
 
+### Day 3 – Exploratory Data Analysis
+
+#### Added
+
+- Comprehensive exploratory data analysis notebook.
+- Target distribution and transformation analysis.
+- Numerical descriptive statistics.
+- Categorical feature profiling.
+- Rare category investigation.
+- Pearson and Spearman correlation analysis.
+- Highly correlated predictor investigation.
+- Neighborhood price analysis.
+- Property quality and amenity analysis.
+- Property age and renovation analysis.
+- Temporal sales analysis.
+- Multivariate property analysis.
+- Statistical association testing.
+- Multiple-testing correction.
+- Advanced outlier investigation.
+- 25 analytical visualizations.
+- 21 analytical CSV reports.
+- 10 data-driven business insights.
+- 13 feature engineering recommendations.
+- Automatically generated business documentation.
+- Final Day 3 validation report.
+
+#### Preserved
+
+- All original development records.
+- All 79 original predictors.
+- Original SalePrice values.
+- Internal holdout isolation.
+
 #### Next
 
-- Day 3 exploratory data analysis.
+- Day 4 advanced feature engineering.

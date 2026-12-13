@@ -1,0 +1,14 @@
+Feature,SourceFeatures,Strategy,Priority
+TotalSF,"TotalBsmtSF, 1stFlrSF, 2ndFlrSF",Combined floor area,High
+HouseAge,"YrSold, YearBuilt",Property age at sale,High
+YearsSinceRemodel,"YrSold, YearRemodAdd",Renovation recency,High
+TotalBathrooms,"FullBath, HalfBath, BsmtFullBath, BsmtHalfBath",Weighted bathroom count,High
+HasGarage,"GarageCars, GarageArea",Binary amenity indicator,Medium
+HasBasement,TotalBsmtSF,Binary amenity indicator,Medium
+HasFireplace,Fireplaces,Binary amenity indicator,Medium
+HasPool,PoolArea,Binary amenity indicator,Medium
+QualityAreaInteraction,"OverallQual, GrLivArea",Quality and size interaction,High
+QualityEncoding,"KitchenQual, ExterQual, BsmtQual",Ordinal encoding,High
+SkewedNumericalFeatures,Selected numerical predictors,Evaluate logarithmic transformations,High
+RareCategories,Selected categorical predictors,Training-only category grouping,Medium
+LogSalePrice,SalePrice,Evaluate log1p target transformation,High

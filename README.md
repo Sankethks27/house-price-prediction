@@ -161,13 +161,90 @@ leakage-safe cross-validation preprocessing.
 
 [Data Cleaning Strategy](docs/data_cleaning_strategy.md)
 
+## Day 3 – Exploratory Data Analysis
+
+Performed comprehensive exploratory analysis
+using the development dataset.
+
+### Analysis Completed
+
+- Target variable distribution analysis.
+- Numerical descriptive statistics.
+- Categorical feature analysis.
+- Rare category investigation.
+- Pearson and Spearman correlation analysis.
+- Multicollinearity investigation.
+- Neighborhood price analysis.
+- Property quality analysis.
+- Garage and basement analysis.
+- Property age and renovation analysis.
+- Monthly and yearly sales analysis.
+- Multivariate analysis.
+- Statistical association analysis.
+- Skewness and outlier investigation.
+
+### EDA Deliverables
+
+| Metric | Result |
+|---|---:|
+| Development Records Analyzed | 1,168 |
+| Numerical Predictors | 34 |
+| Categorical Predictors | 45 |
+| Total Predictors | 79 |
+| Analytical Visualizations | 25 |
+| Business Insights | 10 |
+| Feature Engineering Recommendations | 13 |
+| Records Removed | 0 |
+| Final Validation Checks | 26/26 |
+
+### Key Visualizations
+
+#### Target Distribution
+
+![Sale Price Distribution](images/12_eda_sale_price_distribution.png)
+
+#### Correlation Analysis
+
+![Correlation Heatmap](images/20_correlation_heatmap.png)
+
+#### Property Quality Analysis
+
+![Overall Quality](images/23_overall_quality_vs_sale_price.png)
+
+#### Neighborhood Analysis
+
+![Neighborhood Prices](images/27_neighborhood_median_prices.png)
+
+#### Multivariate Analysis
+
+![Multivariate Analysis](images/33_multivariate_property_analysis.png)
+
+### Business Insights
+
+The actual calculated business findings
+are available in the following document:
+
+[EDA Business Insights](docs/eda_business_insights.md)
+
+### Notebook
+
+[Day 3 – Exploratory Data Analysis](notebooks/03_exploratory_data_analysis.ipynb)
+
+### Data Leakage Prevention
+
+EDA was restricted to the development dataset.
+
+The internal holdout and competition test
+datasets remain separate from exploratory
+feature selection and transformation decisions.
+
 ## Project Progress
 
 | Day | Stage | Status |
 |---|---|---|
 | 1 | Data Understanding | Completed |
 | 2 | Data Cleaning | Completed |
-| 3 | Exploratory Data Analysis | Pending |
+| 3 | Exploratory Data Analysis | Completed |
 | 4 | Feature Engineering | Pending |
 | 5 | Baseline Regression | Pending |
 | 6 | Advanced Regression | Pending |

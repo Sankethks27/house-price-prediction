@@ -1,0 +1,48 @@
+{
+    "project": "House Price Prediction",
+    "project_number": 3,
+    "day": 3,
+    "stage": "Exploratory Data Analysis",
+    "dataset": {
+        "development_rows": 1168,
+        "numerical_features": 34,
+        "categorical_features": 45,
+        "total_predictors": 79
+    },
+    "target_analysis": {
+        "mean_sale_price": 181441.5419520548,
+        "median_sale_price": 165000.0,
+        "minimum_sale_price": 34900.0,
+        "maximum_sale_price": 745000.0,
+        "original_skewness": 1.743128561420854,
+        "log_transformed_skewness": 0.1248902436791891
+    },
+    "strongest_associations": {
+        "numerical_feature": "OverallQual",
+        "pearson_correlation": 0.7855547508295233,
+        "categorical_feature": "Neighborhood",
+        "correlation_ratio": 0.7293158094721404
+    },
+    "neighborhood_analysis": {
+        "highest_median_neighborhood": "NridgHt",
+        "highest_median_price": 314813.0,
+        "lowest_median_neighborhood": "MeadowV",
+        "lowest_median_price": 89500.0
+    },
+    "outlier_analysis": {
+        "target_outlier_candidates": 48,
+        "unusual_property_candidates": 1,
+        "rows_removed": 0
+    },
+    "deliverables": {
+        "analytical_csv_reports": 21,
+        "visualizations": 25,
+        "business_insights": 10,
+        "feature_recommendations": 13
+    },
+    "validation": {
+        "passed_checks": 26,
+        "total_checks": 26
+    },
+    "status": "Completed"
+}
