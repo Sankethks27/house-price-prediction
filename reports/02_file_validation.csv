@@ -1,0 +1,5 @@
+File,FileName,Exists,SizeKB
+Training Dataset,train.csv,True,449.88
+Competition Test Dataset,test.csv,True,440.83
+Data Description,data_description.txt,True,13.06
+Sample Submission,sample_submission.csv,True,31.19

@@ -1,0 +1,53 @@
+{
+    "project": "House Price Prediction",
+    "project_number": 3,
+    "day": 1,
+    "stage": "Data Understanding",
+    "dataset": "Ames Housing Dataset",
+    "problem_type": "Regression",
+    "target_variable": "SalePrice",
+    "identifier_column": "Id",
+    "dataset_dimensions": {
+        "training_rows": 1460,
+        "training_columns": 81,
+        "competition_test_rows": 1459,
+        "competition_test_columns": 80,
+        "predictor_features": 79
+    },
+    "feature_types": {
+        "numerical_features": 36,
+        "categorical_features": 43
+    },
+    "data_quality": {
+        "training_missing_values": 7829,
+        "test_missing_values": 7878,
+        "training_features_with_missing": 19,
+        "test_features_with_missing": 33,
+        "training_duplicate_rows": 0,
+        "test_duplicate_rows": 0,
+        "overlapping_ids": 0,
+        "business_rules_requiring_review": 1
+    },
+    "target_statistics": {
+        "minimum": 34900.0,
+        "maximum": 755000.0,
+        "mean": 180921.19589041095,
+        "median": 163000.0,
+        "standard_deviation": 79442.50288288662,
+        "skewness": 1.8828757597682118,
+        "log1p_skewness": 0.12134661989686531
+    },
+    "environment": {
+        "python": "3.14.3",
+        "pandas": "3.1.2",
+        "numpy": "2.5.5",
+        "scikit_learn": "1.10.0",
+        "random_state": 42
+    },
+    "dataset_modified": false,
+    "status": "Completed",
+    "validation": {
+        "passed_checks": 16,
+        "total_checks": 16
+    }
+}

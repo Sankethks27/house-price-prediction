@@ -1,0 +1,131 @@
+# House Price Prediction
+
+### End-to-End Regression Machine Learning
+
+![Python](https://img.shields.io/badge/Python-Data%20Science-blue?logo=python)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Regression-green)
+![Status](https://img.shields.io/badge/Status-In%20Progress-orange)
+
+## Project Overview
+
+An end-to-end Data Science and Machine Learning project
+designed to predict residential property sale prices
+using the Ames Housing dataset.
+
+The project covers data understanding, preprocessing,
+exploratory data analysis, advanced feature engineering,
+regression modeling, hyperparameter optimization,
+model evaluation, explainability and cloud deployment.
+
+## Business Objective
+
+Develop a machine learning solution that estimates
+residential property sale prices based on historical
+property characteristics.
+
+## Dataset
+
+Source:
+
+[Kaggle – House Prices: Advanced Regression Techniques](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques/data)
+
+| Attribute | Value |
+|---|---:|
+| Training Records | 1,460 |
+| Competition Test Records | 1,459 |
+| Total Records | 2,919 |
+| Predictor Features | 79 |
+| Target Variable | SalePrice |
+| Problem Type | Regression |
+| Currency | USD |
+
+## Technology Stack
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- SciPy
+- Scikit-learn
+- Jupyter Notebook
+- Git and GitHub
+- Streamlit
+
+## Project Workflow
+
+```mermaid
+flowchart TD
+    A[Data Collection] --> B[Data Understanding]
+    B --> C[Data Cleaning]
+    C --> D[Exploratory Data Analysis]
+    D --> E[Feature Engineering]
+    E --> F[Regression Modeling]
+    F --> G[Hyperparameter Optimization]
+    G --> H[Final Model Evaluation]
+    H --> I[Model Explainability]
+    I --> J[Application Deployment]
+```
+
+## Day 1 – Data Understanding
+
+Completed activities:
+
+- Project environment setup
+- Dataset loading
+- Dataset schema validation
+- Numerical and categorical feature analysis
+- Missing value assessment
+- Identifier validation
+- Descriptive statistics
+- Target variable analysis
+- Business rule validation
+- Dataset fingerprint generation
+- Analytical report generation
+
+### Initial Visualizations
+
+![Missing Values](images/01_training_missing_values.png)
+
+![Sale Price Distribution](images/02_sale_price_distribution.png)
+
+![Log Sale Price Distribution](images/04_log_sale_price_distribution.png)
+
+### Notebook
+
+[Day 1 – Data Understanding](notebooks/01_data_understanding.ipynb)
+
+## Project Progress
+
+| Day | Stage | Status |
+|---|---|---|
+| 1 | Data Understanding | Completed |
+| 2 | Data Cleaning | Pending |
+| 3 | Exploratory Data Analysis | Pending |
+| 4 | Feature Engineering | Pending |
+| 5 | Baseline Regression | Pending |
+| 6 | Advanced Regression | Pending |
+| 7 | Hyperparameter Optimization | Pending |
+| 8 | Final Model Evaluation | Pending |
+| 9 | Application Deployment | Pending |
+| 10 | Professional Portfolio | Pending |
+
+## Data Availability
+
+Raw competition datasets are excluded from version control.
+
+Download the original files from the official Kaggle
+competition and place them in data/raw/.
+
+## Author
+
+Sanketh
+
+Data Science | Machine Learning | Data Analytics
+
+## Disclaimer
+
+This project is intended for educational and professional
+portfolio demonstration purposes. Predictions should not
+be used as professional property valuations without
+additional validation.

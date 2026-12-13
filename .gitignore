@@ -1,0 +1,49 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Raw competition datasets
+data/raw/*
+!data/raw/.gitkeep
+
+# Intermediate datasets
+data/processed/*
+!data/processed/.gitkeep
+
+data/features/*
+!data/features/.gitkeep
+
+data/predictions/*
+!data/predictions/.gitkeep
+
+# Environment variables and credentials
+.env
+.env.*
+kaggle.json
+.streamlit/secrets.toml
+
+# Temporary files
+*.tmp
+*.log
+*.zip
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Operating system files
+.DS_Store
+Thumbs.db

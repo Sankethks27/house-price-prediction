@@ -1,0 +1,8 @@
+Metric,Training,CompetitionTest
+Rows,1460,1459
+Columns,81,80
+Predictor Features,79,79
+Identifier Columns,1,1
+Target Columns,1,0
+Total Missing Values,7829,7878
+Duplicate Rows,0,0
