@@ -1,0 +1,37 @@
+Dataset,BusinessRule,RecordsChecked,ViolationCount,Status
+Development,PositiveLotArea,1168,0,Passed
+Development,PositiveLivingArea,1168,0,Passed
+Development,ValidOverallQuality,1168,0,Passed
+Development,ValidOverallCondition,1168,0,Passed
+Development,ConstructionBeforeSale,1168,0,Passed
+Development,RemodelBeforeSale,1168,1,Review Required
+Development,RemodelNotBeforeConstruction,1168,0,Passed
+Development,NonNegativeGarageArea,1168,0,Passed
+Development,NonNegativeBasementArea,1168,0,Passed
+Development,ValidSaleMonth,1168,0,Passed
+Development,NonNegativePoolArea,1168,0,Passed
+Development,NonNegativeFireplaces,1168,0,Passed
+InternalHoldout,PositiveLotArea,292,0,Passed
+InternalHoldout,PositiveLivingArea,292,0,Passed
+InternalHoldout,ValidOverallQuality,292,0,Passed
+InternalHoldout,ValidOverallCondition,292,0,Passed
+InternalHoldout,ConstructionBeforeSale,292,0,Passed
+InternalHoldout,RemodelBeforeSale,292,0,Passed
+InternalHoldout,RemodelNotBeforeConstruction,292,0,Passed
+InternalHoldout,NonNegativeGarageArea,292,0,Passed
+InternalHoldout,NonNegativeBasementArea,292,0,Passed
+InternalHoldout,ValidSaleMonth,292,0,Passed
+InternalHoldout,NonNegativePoolArea,292,0,Passed
+InternalHoldout,NonNegativeFireplaces,292,0,Passed
+CompetitionTest,PositiveLotArea,1459,0,Passed
+CompetitionTest,PositiveLivingArea,1459,0,Passed
+CompetitionTest,ValidOverallQuality,1459,0,Passed
+CompetitionTest,ValidOverallCondition,1459,0,Passed
+CompetitionTest,ConstructionBeforeSale,1459,1,Review Required
+CompetitionTest,RemodelBeforeSale,1459,2,Review Required
+CompetitionTest,RemodelNotBeforeConstruction,1459,1,Review Required
+CompetitionTest,NonNegativeGarageArea,1459,0,Passed
+CompetitionTest,NonNegativeBasementArea,1459,0,Passed
+CompetitionTest,ValidSaleMonth,1459,0,Passed
+CompetitionTest,NonNegativePoolArea,1459,0,Passed
+CompetitionTest,NonNegativeFireplaces,1459,0,Passed

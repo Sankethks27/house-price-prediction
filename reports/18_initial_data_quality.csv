@@ -1,0 +1,3 @@
+Dataset,Rows,Columns,MissingValues,ColumnsWithMissing,DuplicateRows,DuplicateIDs,MissingIDs
+Training,1460,81,7829,19,0,0,0
+CompetitionTest,1459,80,7878,33,0,0,0

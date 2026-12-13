@@ -95,12 +95,78 @@ Completed activities:
 
 [Day 1 – Data Understanding](notebooks/01_data_understanding.ipynb)
 
+## Day 2 – Data Cleaning and Preprocessing
+
+Completed activities:
+
+- Reproducible development and holdout split.
+- Raw dataset fingerprint validation.
+- Structural missing value treatment.
+- Feature-specific cleaning rules.
+- Analytical data type correction.
+- Training-only statistical imputation.
+- Neighborhood-based LotFrontage imputation.
+- Duplicate and identifier validation.
+- Preliminary numerical outlier detection.
+- Housing business rule validation.
+- Reusable Python cleaning module.
+- Processed dataset generation.
+- Final data quality validation.
+
+### Dataset Partitioning
+
+| Dataset | Records |
+|---|---:|
+| Development | 1,168 |
+| Internal Holdout | 292 |
+| Competition Test | 1,459 |
+
+### Cleaning Results
+
+| Metric | Result |
+|---|---:|
+| Original Labeled Records Preserved | 1,460 |
+| Competition Records Preserved | 1,459 |
+| Numerical Predictors | 34 |
+| Categorical Predictors | 45 |
+| Total Predictors | 79 |
+| Remaining Missing Values | 0 |
+| Rows Removed | 0 |
+| Features Removed | 0 |
+| Outliers Removed | 0 |
+| Processed Datasets | 6 |
+| Final Validation Checks | 22/22 |
+
+### Data Cleaning Visualizations
+
+![Missing Value Reduction](images/08_missing_value_reduction.png)
+
+![Feature Type Correction](images/09_feature_type_correction.png)
+
+![Potential Numerical Outliers](images/10_numerical_outlier_counts.png)
+
+### Data Leakage Prevention
+
+Statistical imputation parameters were calculated
+using the development dataset only.
+
+Structurally cleaned datasets are preserved for
+leakage-safe cross-validation preprocessing.
+
+### Notebook
+
+[Day 2 – Data Cleaning](notebooks/02_data_cleaning.ipynb)
+
+### Documentation
+
+[Data Cleaning Strategy](docs/data_cleaning_strategy.md)
+
 ## Project Progress
 
 | Day | Stage | Status |
 |---|---|---|
 | 1 | Data Understanding | Completed |
-| 2 | Data Cleaning | Pending |
+| 2 | Data Cleaning | Completed |
 | 3 | Exploratory Data Analysis | Pending |
 | 4 | Feature Engineering | Pending |
 | 5 | Baseline Regression | Pending |

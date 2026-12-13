@@ -1,0 +1,80 @@
+Feature,FeatureType,Strategy,FallbackValue,FittedOn
+LotFrontage,Numerical,Neighborhood Median + Global Median,70.0,Development
+LotArea,Numerical,Median,9600.0,Development
+OverallQual,Numerical,Median,6.0,Development
+OverallCond,Numerical,Median,5.0,Development
+YearBuilt,Numerical,Median,1972.0,Development
+YearRemodAdd,Numerical,Median,1994.0,Development
+MasVnrArea,Numerical,Median,0.0,Development
+BsmtFinSF1,Numerical,Median,384.5,Development
+BsmtFinSF2,Numerical,Median,0.0,Development
+BsmtUnfSF,Numerical,Median,480.0,Development
+TotalBsmtSF,Numerical,Median,997.5,Development
+1stFlrSF,Numerical,Median,1095.0,Development
+2ndFlrSF,Numerical,Median,0.0,Development
+LowQualFinSF,Numerical,Median,0.0,Development
+GrLivArea,Numerical,Median,1473.0,Development
+BsmtFullBath,Numerical,Median,0.0,Development
+BsmtHalfBath,Numerical,Median,0.0,Development
+FullBath,Numerical,Median,2.0,Development
+HalfBath,Numerical,Median,0.0,Development
+BedroomAbvGr,Numerical,Median,3.0,Development
+KitchenAbvGr,Numerical,Median,1.0,Development
+TotRmsAbvGrd,Numerical,Median,6.0,Development
+Fireplaces,Numerical,Median,1.0,Development
+GarageYrBlt,Numerical,Median,1978.0,Development
+GarageCars,Numerical,Median,2.0,Development
+GarageArea,Numerical,Median,482.0,Development
+WoodDeckSF,Numerical,Median,0.0,Development
+OpenPorchSF,Numerical,Median,27.0,Development
+EnclosedPorch,Numerical,Median,0.0,Development
+3SsnPorch,Numerical,Median,0.0,Development
+ScreenPorch,Numerical,Median,0.0,Development
+PoolArea,Numerical,Median,0.0,Development
+MiscVal,Numerical,Median,0.0,Development
+YrSold,Numerical,Median,2008.0,Development
+MSSubClass,Categorical,Most Frequent,20,Development
+MSZoning,Categorical,Most Frequent,RL,Development
+Street,Categorical,Most Frequent,Pave,Development
+Alley,Categorical,Most Frequent,Absent,Development
+LotShape,Categorical,Most Frequent,Reg,Development
+LandContour,Categorical,Most Frequent,Lvl,Development
+Utilities,Categorical,Most Frequent,AllPub,Development
+LotConfig,Categorical,Most Frequent,Inside,Development
+LandSlope,Categorical,Most Frequent,Gtl,Development
+Neighborhood,Categorical,Most Frequent,NAmes,Development
+Condition1,Categorical,Most Frequent,Norm,Development
+Condition2,Categorical,Most Frequent,Norm,Development
+BldgType,Categorical,Most Frequent,1Fam,Development
+HouseStyle,Categorical,Most Frequent,1Story,Development
+RoofStyle,Categorical,Most Frequent,Gable,Development
+RoofMatl,Categorical,Most Frequent,CompShg,Development
+Exterior1st,Categorical,Most Frequent,VinylSd,Development
+Exterior2nd,Categorical,Most Frequent,VinylSd,Development
+MasVnrType,Categorical,Most Frequent,Absent,Development
+ExterQual,Categorical,Most Frequent,TA,Development
+ExterCond,Categorical,Most Frequent,TA,Development
+Foundation,Categorical,Most Frequent,PConc,Development
+BsmtQual,Categorical,Most Frequent,TA,Development
+BsmtCond,Categorical,Most Frequent,TA,Development
+BsmtExposure,Categorical,Most Frequent,No,Development
+BsmtFinType1,Categorical,Most Frequent,Unf,Development
+BsmtFinType2,Categorical,Most Frequent,Unf,Development
+Heating,Categorical,Most Frequent,GasA,Development
+HeatingQC,Categorical,Most Frequent,Ex,Development
+CentralAir,Categorical,Most Frequent,Y,Development
+Electrical,Categorical,Most Frequent,SBrkr,Development
+KitchenQual,Categorical,Most Frequent,TA,Development
+Functional,Categorical,Most Frequent,Typ,Development
+FireplaceQu,Categorical,Most Frequent,Absent,Development
+GarageType,Categorical,Most Frequent,Attchd,Development
+GarageFinish,Categorical,Most Frequent,Unf,Development
+GarageQual,Categorical,Most Frequent,TA,Development
+GarageCond,Categorical,Most Frequent,TA,Development
+PavedDrive,Categorical,Most Frequent,Y,Development
+PoolQC,Categorical,Most Frequent,Absent,Development
+Fence,Categorical,Most Frequent,Absent,Development
+MiscFeature,Categorical,Most Frequent,Absent,Development
+MoSold,Categorical,Most Frequent,6,Development
+SaleType,Categorical,Most Frequent,WD,Development
+SaleCondition,Categorical,Most Frequent,Normal,Development
