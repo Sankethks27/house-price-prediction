@@ -1,0 +1,49 @@
+{
+    "project": "House Price Prediction",
+    "project_number": 3,
+    "day": 7,
+    "stage": "Hyperparameter Tuning and Ensemble Learning",
+    "dataset": {
+        "development_rows": 1168,
+        "original_predictors": 79,
+        "holdout_evaluated": false
+    },
+    "training": {
+        "original_models": 13,
+        "tuned_models": 3,
+        "ensemble_models": 3,
+        "total_candidates": 19,
+        "cv_folds": 5,
+        "randomized_cv_fits": 150,
+        "grid_cv_fits": 210,
+        "tuned_evaluation_cv_fits": 15,
+        "ensemble_evaluation_cv_fits": 15,
+        "day7_top_level_cv_fits": 390,
+        "cumulative_top_level_cv_fits": 465
+    },
+    "final_candidate": {
+        "name": "Tuned CatBoost Regressor",
+        "stage": "Tuned",
+        "cv_mae": 13825.60525586041,
+        "cv_rmse": 24048.79555884277,
+        "cv_rmsle": 0.11418970082965174,
+        "cv_r2": 0.9026997345536097,
+        "improvement_over_day6_percent": 4.121632283747163
+    },
+    "shortlisted_models": [
+        "CatBoost Regressor",
+        "Gradient Boosting Regressor",
+        "XGBoost Regressor"
+    ],
+    "deliverables": {
+        "analytical_csv_reports": 15,
+        "visualizations": 13,
+        "prediction_files": 3,
+        "model_artifacts": 4
+    },
+    "validation": {
+        "passed_checks": 44,
+        "total_checks": 44
+    },
+    "status": "Completed"
+}

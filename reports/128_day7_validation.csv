@@ -1,0 +1,45 @@
+ValidationCheck,Status
+Day 6 Completed,Passed
+Development Rows Correct,Passed
+Original Predictors Correct,Passed
+Target Excluded,Passed
+Identifier Excluded,Passed
+Target Values Positive,Passed
+Target Values Finite,Passed
+Unique Property Identifiers,Passed
+Property Order Preserved,Passed
+Target Values Preserved,Passed
+Identical CV Fold Assignments,Passed
+Three Shortlisted Models,Passed
+Three Randomized Searches,Passed
+Three Grid Searches,Passed
+Three Tuned Configurations,Passed
+Fifteen Tuned CV Fits,Passed
+Three Ensemble Models,Passed
+Fifteen Ensemble CV Fits,Passed
+Ensemble Weights Sum To One,Passed
+Ensemble Weights Positive,Passed
+Three Tuned Prediction Sets,Passed
+Three Ensemble Prediction Sets,Passed
+Complete New OOF Predictions,Passed
+Finite New OOF Predictions,Passed
+Nonnegative New OOF Predictions,Passed
+Nineteen Model Candidates,Passed
+Unique Candidate Names,Passed
+Correct Final Ranking,Passed
+Finite Candidate RMSLE,Passed
+Final Candidate Identified,Passed
+Final Candidate Not Worse Than Day 6,Passed
+Final Residual Report Complete,Passed
+Residual Formula Correct,Passed
+Four Model Artifacts Generated,Passed
+Model Reload Successful,Passed
+Fifteen Analytical Reports Generated,Passed
+Analytical Reports Exist,Passed
+Three Prediction Files Generated,Passed
+Prediction Files Exist,Passed
+Thirteen Visualizations Generated,Passed
+Visualization Files Exist,Passed
+Model Metadata Generated,Passed
+Documentation Generated,Passed
+Holdout Reserved,Passed

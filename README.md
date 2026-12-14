@@ -336,7 +336,7 @@ model development.
 | 4 | Feature Engineering | Completed |
 | 5 | Baseline Regression | Completed |
 | 6 | Advanced Regression | Completed |
-| 7 | Hyperparameter Optimization | Pending |
+| 7 | Hyperparameter Optimization | Completed |
 | 8 | Final Model Evaluation | Pending |
 | 9 | Application Deployment | Pending |
 | 10 | Professional Portfolio | Pending |
@@ -504,3 +504,64 @@ cross-validation estimates.
 The internal holdout dataset remains reserved
 for final independent evaluation.
 <!-- DAY6_END -->
+
+<!-- DAY7_START -->
+## Day 7 ? Hyperparameter Tuning and Ensemble Learning
+
+Optimized three shortlisted regression models using
+randomized search and focused grid-search refinement.
+
+### Ensemble Models
+
+- Voting Regressor
+- Weighted Voting Regressor
+- Stacking Regressor
+
+### Final Model Candidate
+
+| Metric | Result |
+|---|---:|
+| Model | Tuned CatBoost Regressor |
+| Stage | Tuned |
+| CV MAE | $13,825.61 |
+| CV RMSE | $24,048.80 |
+| CV RMSLE | 0.1142 |
+| CV R? | 0.9027 |
+| Improvement over Day 6 | 4.12% |
+
+### Training Summary
+
+| Item | Count |
+|---|---:|
+| Original models | 13 |
+| Tuned models | 3 |
+| Ensemble models | 3 |
+| Total candidates | 19 |
+| Randomized search CV fits | 150 |
+| Grid search CV fits | 210 |
+| Day 7 top-level CV fits | 390 |
+
+### Key Visualizations
+
+![Optimization](images/70_hyperparameter_optimization.png)
+
+![Tuning Improvement](images/71_tuning_improvement.png)
+
+![Ensemble Comparison](images/74_tuned_ensemble_comparison.png)
+
+![Final Leaderboard](images/75_final_model_leaderboard.png)
+
+![Final Predictions](images/78_final_candidate_predictions.png)
+
+### Documentation
+
+[Day 7 Notebook](notebooks/07_hyperparameter_tuning.ipynb)
+
+[Hyperparameter Tuning Results](docs/hyperparameter_tuning_results.md)
+
+### Evaluation Note
+
+These results represent development model-selection
+performance. Independent holdout evaluation is
+reserved for Day 8.
+<!-- DAY7_END -->

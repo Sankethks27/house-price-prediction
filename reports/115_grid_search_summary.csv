@@ -1,0 +1,4 @@
+Model,BestGridRMSLE,Candidates,CVFits,SearchTimeSeconds,BestParameters
+CatBoost Regressor,0.11418970082965171,12,60,466.8029020000249,"{""regressor__regressor__iterations"": 700, ""regressor__regressor__l2_leaf_reg"": 1, ""regressor__regressor__learning_rate"": 0.05}"
+Gradient Boosting Regressor,0.12028026835986476,12,60,191.45448119999492,"{""regressor__regressor__min_samples_leaf"": 2, ""regressor__regressor__n_estimators"": 500, ""regressor__regressor__subsample"": 0.8}"
+XGBoost Regressor,0.12180296532067866,18,90,122.352200000023,"{""regressor__regressor__reg_alpha"": 0.01, ""regressor__regressor__reg_lambda"": 1.0, ""regressor__regressor__subsample"": 0.8}"
