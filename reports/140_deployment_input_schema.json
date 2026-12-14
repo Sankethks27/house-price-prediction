@@ -1,0 +1,814 @@
+{
+    "LotFrontage": {
+        "type": "numerical",
+        "minimum": 21.0,
+        "maximum": 313.0,
+        "default": 69.0
+    },
+    "LotArea": {
+        "type": "numerical",
+        "minimum": 1300.0,
+        "maximum": 215245.0,
+        "default": 9478.5
+    },
+    "OverallQual": {
+        "type": "numerical",
+        "minimum": 1.0,
+        "maximum": 10.0,
+        "default": 6.0
+    },
+    "OverallCond": {
+        "type": "numerical",
+        "minimum": 1.0,
+        "maximum": 9.0,
+        "default": 5.0
+    },
+    "YearBuilt": {
+        "type": "numerical",
+        "minimum": 1872.0,
+        "maximum": 2010.0,
+        "default": 1973.0
+    },
+    "YearRemodAdd": {
+        "type": "numerical",
+        "minimum": 1950.0,
+        "maximum": 2010.0,
+        "default": 1994.0
+    },
+    "MasVnrArea": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 1600.0,
+        "default": 0.0
+    },
+    "BsmtFinSF1": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 5644.0,
+        "default": 383.5
+    },
+    "BsmtFinSF2": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 1474.0,
+        "default": 0.0
+    },
+    "BsmtUnfSF": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 2336.0,
+        "default": 477.5
+    },
+    "TotalBsmtSF": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 6110.0,
+        "default": 991.5
+    },
+    "1stFlrSF": {
+        "type": "numerical",
+        "minimum": 334.0,
+        "maximum": 4692.0,
+        "default": 1087.0
+    },
+    "2ndFlrSF": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 2065.0,
+        "default": 0.0
+    },
+    "LowQualFinSF": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 572.0,
+        "default": 0.0
+    },
+    "GrLivArea": {
+        "type": "numerical",
+        "minimum": 334.0,
+        "maximum": 5642.0,
+        "default": 1464.0
+    },
+    "BsmtFullBath": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 3.0,
+        "default": 0.0
+    },
+    "BsmtHalfBath": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 2.0,
+        "default": 0.0
+    },
+    "FullBath": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 3.0,
+        "default": 2.0
+    },
+    "HalfBath": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 2.0,
+        "default": 0.0
+    },
+    "BedroomAbvGr": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 8.0,
+        "default": 3.0
+    },
+    "KitchenAbvGr": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 3.0,
+        "default": 1.0
+    },
+    "TotRmsAbvGrd": {
+        "type": "numerical",
+        "minimum": 2.0,
+        "maximum": 14.0,
+        "default": 6.0
+    },
+    "Fireplaces": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 3.0,
+        "default": 1.0
+    },
+    "GarageYrBlt": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 2010.0,
+        "default": 1977.0
+    },
+    "GarageCars": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 4.0,
+        "default": 2.0
+    },
+    "GarageArea": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 1418.0,
+        "default": 480.0
+    },
+    "WoodDeckSF": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 857.0,
+        "default": 0.0
+    },
+    "OpenPorchSF": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 547.0,
+        "default": 25.0
+    },
+    "EnclosedPorch": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 552.0,
+        "default": 0.0
+    },
+    "3SsnPorch": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 508.0,
+        "default": 0.0
+    },
+    "ScreenPorch": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 480.0,
+        "default": 0.0
+    },
+    "PoolArea": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 738.0,
+        "default": 0.0
+    },
+    "MiscVal": {
+        "type": "numerical",
+        "minimum": 0.0,
+        "maximum": 15500.0,
+        "default": 0.0
+    },
+    "YrSold": {
+        "type": "numerical",
+        "minimum": 2006.0,
+        "maximum": 2010.0,
+        "default": 2008.0
+    },
+    "MSSubClass": {
+        "type": "categorical",
+        "options": [
+            "120",
+            "160",
+            "180",
+            "190",
+            "20",
+            "30",
+            "40",
+            "45",
+            "50",
+            "60",
+            "70",
+            "75",
+            "80",
+            "85",
+            "90"
+        ],
+        "default": "20",
+        "allows_missing": false
+    },
+    "MSZoning": {
+        "type": "categorical",
+        "options": [
+            "C (all)",
+            "FV",
+            "RH",
+            "RL",
+            "RM"
+        ],
+        "default": "RL",
+        "allows_missing": false
+    },
+    "Street": {
+        "type": "categorical",
+        "options": [
+            "Grvl",
+            "Pave"
+        ],
+        "default": "Pave",
+        "allows_missing": false
+    },
+    "Alley": {
+        "type": "categorical",
+        "options": [
+            "Absent",
+            "Grvl",
+            "Pave"
+        ],
+        "default": "Absent",
+        "allows_missing": false
+    },
+    "LotShape": {
+        "type": "categorical",
+        "options": [
+            "IR1",
+            "IR2",
+            "IR3",
+            "Reg"
+        ],
+        "default": "Reg",
+        "allows_missing": false
+    },
+    "LandContour": {
+        "type": "categorical",
+        "options": [
+            "Bnk",
+            "HLS",
+            "Low",
+            "Lvl"
+        ],
+        "default": "Lvl",
+        "allows_missing": false
+    },
+    "Utilities": {
+        "type": "categorical",
+        "options": [
+            "AllPub",
+            "NoSeWa"
+        ],
+        "default": "AllPub",
+        "allows_missing": false
+    },
+    "LotConfig": {
+        "type": "categorical",
+        "options": [
+            "Corner",
+            "CulDSac",
+            "FR2",
+            "FR3",
+            "Inside"
+        ],
+        "default": "Inside",
+        "allows_missing": false
+    },
+    "LandSlope": {
+        "type": "categorical",
+        "options": [
+            "Gtl",
+            "Mod",
+            "Sev"
+        ],
+        "default": "Gtl",
+        "allows_missing": false
+    },
+    "Neighborhood": {
+        "type": "categorical",
+        "options": [
+            "Blmngtn",
+            "Blueste",
+            "BrDale",
+            "BrkSide",
+            "ClearCr",
+            "CollgCr",
+            "Crawfor",
+            "Edwards",
+            "Gilbert",
+            "IDOTRR",
+            "MeadowV",
+            "Mitchel",
+            "NAmes",
+            "NPkVill",
+            "NWAmes",
+            "NoRidge",
+            "NridgHt",
+            "OldTown",
+            "SWISU",
+            "Sawyer",
+            "SawyerW",
+            "Somerst",
+            "StoneBr",
+            "Timber",
+            "Veenker"
+        ],
+        "default": "NAmes",
+        "allows_missing": false
+    },
+    "Condition1": {
+        "type": "categorical",
+        "options": [
+            "Artery",
+            "Feedr",
+            "Norm",
+            "PosA",
+            "PosN",
+            "RRAe",
+            "RRAn",
+            "RRNe",
+            "RRNn"
+        ],
+        "default": "Norm",
+        "allows_missing": false
+    },
+    "Condition2": {
+        "type": "categorical",
+        "options": [
+            "Artery",
+            "Feedr",
+            "Norm",
+            "PosA",
+            "PosN",
+            "RRAe",
+            "RRAn",
+            "RRNn"
+        ],
+        "default": "Norm",
+        "allows_missing": false
+    },
+    "BldgType": {
+        "type": "categorical",
+        "options": [
+            "1Fam",
+            "2fmCon",
+            "Duplex",
+            "Twnhs",
+            "TwnhsE"
+        ],
+        "default": "1Fam",
+        "allows_missing": false
+    },
+    "HouseStyle": {
+        "type": "categorical",
+        "options": [
+            "1.5Fin",
+            "1.5Unf",
+            "1Story",
+            "2.5Fin",
+            "2.5Unf",
+            "2Story",
+            "SFoyer",
+            "SLvl"
+        ],
+        "default": "1Story",
+        "allows_missing": false
+    },
+    "RoofStyle": {
+        "type": "categorical",
+        "options": [
+            "Flat",
+            "Gable",
+            "Gambrel",
+            "Hip",
+            "Mansard",
+            "Shed"
+        ],
+        "default": "Gable",
+        "allows_missing": false
+    },
+    "RoofMatl": {
+        "type": "categorical",
+        "options": [
+            "ClyTile",
+            "CompShg",
+            "Membran",
+            "Metal",
+            "Roll",
+            "Tar&Grv",
+            "WdShake",
+            "WdShngl"
+        ],
+        "default": "CompShg",
+        "allows_missing": false
+    },
+    "Exterior1st": {
+        "type": "categorical",
+        "options": [
+            "AsbShng",
+            "AsphShn",
+            "BrkComm",
+            "BrkFace",
+            "CBlock",
+            "CemntBd",
+            "HdBoard",
+            "ImStucc",
+            "MetalSd",
+            "Plywood",
+            "Stone",
+            "Stucco",
+            "VinylSd",
+            "Wd Sdng",
+            "WdShing"
+        ],
+        "default": "VinylSd",
+        "allows_missing": false
+    },
+    "Exterior2nd": {
+        "type": "categorical",
+        "options": [
+            "AsbShng",
+            "AsphShn",
+            "Brk Cmn",
+            "BrkFace",
+            "CBlock",
+            "CmentBd",
+            "HdBoard",
+            "ImStucc",
+            "MetalSd",
+            "Other",
+            "Plywood",
+            "Stone",
+            "Stucco",
+            "VinylSd",
+            "Wd Sdng",
+            "Wd Shng"
+        ],
+        "default": "VinylSd",
+        "allows_missing": false
+    },
+    "MasVnrType": {
+        "type": "categorical",
+        "options": [
+            "Absent",
+            "BrkCmn",
+            "BrkFace",
+            "Stone"
+        ],
+        "default": "Absent",
+        "allows_missing": true
+    },
+    "ExterQual": {
+        "type": "categorical",
+        "options": [
+            "Ex",
+            "Fa",
+            "Gd",
+            "TA"
+        ],
+        "default": "TA",
+        "allows_missing": false
+    },
+    "ExterCond": {
+        "type": "categorical",
+        "options": [
+            "Ex",
+            "Fa",
+            "Gd",
+            "Po",
+            "TA"
+        ],
+        "default": "TA",
+        "allows_missing": false
+    },
+    "Foundation": {
+        "type": "categorical",
+        "options": [
+            "BrkTil",
+            "CBlock",
+            "PConc",
+            "Slab",
+            "Stone",
+            "Wood"
+        ],
+        "default": "PConc",
+        "allows_missing": false
+    },
+    "BsmtQual": {
+        "type": "categorical",
+        "options": [
+            "Absent",
+            "Ex",
+            "Fa",
+            "Gd",
+            "TA"
+        ],
+        "default": "TA",
+        "allows_missing": false
+    },
+    "BsmtCond": {
+        "type": "categorical",
+        "options": [
+            "Absent",
+            "Fa",
+            "Gd",
+            "Po",
+            "TA"
+        ],
+        "default": "TA",
+        "allows_missing": false
+    },
+    "BsmtExposure": {
+        "type": "categorical",
+        "options": [
+            "Absent",
+            "Av",
+            "Gd",
+            "Mn",
+            "No"
+        ],
+        "default": "No",
+        "allows_missing": true
+    },
+    "BsmtFinType1": {
+        "type": "categorical",
+        "options": [
+            "ALQ",
+            "Absent",
+            "BLQ",
+            "GLQ",
+            "LwQ",
+            "Rec",
+            "Unf"
+        ],
+        "default": "Unf",
+        "allows_missing": false
+    },
+    "BsmtFinType2": {
+        "type": "categorical",
+        "options": [
+            "ALQ",
+            "Absent",
+            "BLQ",
+            "GLQ",
+            "LwQ",
+            "Rec",
+            "Unf"
+        ],
+        "default": "Unf",
+        "allows_missing": true
+    },
+    "Heating": {
+        "type": "categorical",
+        "options": [
+            "Floor",
+            "GasA",
+            "GasW",
+            "Grav",
+            "OthW",
+            "Wall"
+        ],
+        "default": "GasA",
+        "allows_missing": false
+    },
+    "HeatingQC": {
+        "type": "categorical",
+        "options": [
+            "Ex",
+            "Fa",
+            "Gd",
+            "Po",
+            "TA"
+        ],
+        "default": "Ex",
+        "allows_missing": false
+    },
+    "CentralAir": {
+        "type": "categorical",
+        "options": [
+            "N",
+            "Y"
+        ],
+        "default": "Y",
+        "allows_missing": false
+    },
+    "Electrical": {
+        "type": "categorical",
+        "options": [
+            "FuseA",
+            "FuseF",
+            "FuseP",
+            "Mix",
+            "SBrkr"
+        ],
+        "default": "SBrkr",
+        "allows_missing": true
+    },
+    "KitchenQual": {
+        "type": "categorical",
+        "options": [
+            "Ex",
+            "Fa",
+            "Gd",
+            "TA"
+        ],
+        "default": "TA",
+        "allows_missing": false
+    },
+    "Functional": {
+        "type": "categorical",
+        "options": [
+            "Maj1",
+            "Maj2",
+            "Min1",
+            "Min2",
+            "Mod",
+            "Sev",
+            "Typ"
+        ],
+        "default": "Typ",
+        "allows_missing": false
+    },
+    "FireplaceQu": {
+        "type": "categorical",
+        "options": [
+            "Absent",
+            "Ex",
+            "Fa",
+            "Gd",
+            "Po",
+            "TA"
+        ],
+        "default": "Absent",
+        "allows_missing": false
+    },
+    "GarageType": {
+        "type": "categorical",
+        "options": [
+            "2Types",
+            "Absent",
+            "Attchd",
+            "Basment",
+            "BuiltIn",
+            "CarPort",
+            "Detchd"
+        ],
+        "default": "Attchd",
+        "allows_missing": false
+    },
+    "GarageFinish": {
+        "type": "categorical",
+        "options": [
+            "Absent",
+            "Fin",
+            "RFn",
+            "Unf"
+        ],
+        "default": "Unf",
+        "allows_missing": false
+    },
+    "GarageQual": {
+        "type": "categorical",
+        "options": [
+            "Absent",
+            "Ex",
+            "Fa",
+            "Gd",
+            "Po",
+            "TA"
+        ],
+        "default": "TA",
+        "allows_missing": false
+    },
+    "GarageCond": {
+        "type": "categorical",
+        "options": [
+            "Absent",
+            "Ex",
+            "Fa",
+            "Gd",
+            "Po",
+            "TA"
+        ],
+        "default": "TA",
+        "allows_missing": false
+    },
+    "PavedDrive": {
+        "type": "categorical",
+        "options": [
+            "N",
+            "P",
+            "Y"
+        ],
+        "default": "Y",
+        "allows_missing": false
+    },
+    "PoolQC": {
+        "type": "categorical",
+        "options": [
+            "Absent",
+            "Ex",
+            "Fa",
+            "Gd"
+        ],
+        "default": "Absent",
+        "allows_missing": false
+    },
+    "Fence": {
+        "type": "categorical",
+        "options": [
+            "Absent",
+            "GdPrv",
+            "GdWo",
+            "MnPrv",
+            "MnWw"
+        ],
+        "default": "Absent",
+        "allows_missing": false
+    },
+    "MiscFeature": {
+        "type": "categorical",
+        "options": [
+            "Absent",
+            "Gar2",
+            "Othr",
+            "Shed",
+            "TenC"
+        ],
+        "default": "Absent",
+        "allows_missing": false
+    },
+    "MoSold": {
+        "type": "categorical",
+        "options": [
+            "1",
+            "10",
+            "11",
+            "12",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+        ],
+        "default": "6",
+        "allows_missing": false
+    },
+    "SaleType": {
+        "type": "categorical",
+        "options": [
+            "COD",
+            "CWD",
+            "Con",
+            "ConLD",
+            "ConLI",
+            "ConLw",
+            "New",
+            "Oth",
+            "WD"
+        ],
+        "default": "WD",
+        "allows_missing": false
+    },
+    "SaleCondition": {
+        "type": "categorical",
+        "options": [
+            "Abnorml",
+            "AdjLand",
+            "Alloca",
+            "Family",
+            "Normal",
+            "Partial"
+        ],
+        "default": "Normal",
+        "allows_missing": false
+    }
+}

@@ -1,0 +1,69 @@
+{
+    "project": "House Price Prediction",
+    "project_number": 3,
+    "day": 8,
+    "stage": "Final Model Evaluation and Explainability",
+    "model": {
+        "name": "Tuned CatBoost Regressor",
+        "stage": "Tuned",
+        "version": "1.0.0"
+    },
+    "dataset": {
+        "development_rows": 1168,
+        "holdout_rows": 292,
+        "deployment_training_rows": 1460,
+        "competition_test_rows": 1459,
+        "original_predictors": 79
+    },
+    "holdout_metrics": {
+        "MAE": 14797.967702762204,
+        "MSE": 745868435.8996164,
+        "RMSE": 27310.592009321517,
+        "RMSLE": 0.1307365859782329,
+        "R2": 0.9027592287795094,
+        "MAPE": 8.711246696185865
+    },
+    "generalization": {
+        "development_cv_rmsle": 0.11418970082965174,
+        "holdout_rmsle": 0.1307365859782329,
+        "rmsle_gap": 0.01654688514858116,
+        "baseline_rmse_improvement_percent": 69.19875442339332
+    },
+    "explainability": {
+        "permutation_features": 79,
+        "top_10_features": [
+            "OverallQual",
+            "2ndFlrSF",
+            "1stFlrSF",
+            "TotalBsmtSF",
+            "GrLivArea",
+            "YearBuilt",
+            "OverallCond",
+            "YearRemodAdd",
+            "FullBath",
+            "LotArea"
+        ],
+        "local_explanation_features": 10,
+        "local_explanation_method": "Reference-value replacement"
+    },
+    "deployment": {
+        "model_file": "final_house_price_model.joblib",
+        "model_size_mb": 0.2587909698486328,
+        "model_refitted": true,
+        "model_reload_valid": true,
+        "independent_holdout_evaluated": true
+    },
+    "deliverables": {
+        "analytical_csv_reports": 11,
+        "visualizations": 13,
+        "prediction_files": 2,
+        "submission_rows": 1459,
+        "deployment_models": 1,
+        "documentation_files": 2
+    },
+    "validation": {
+        "passed_checks": 54,
+        "total_checks": 54
+    },
+    "status": "Completed"
+}

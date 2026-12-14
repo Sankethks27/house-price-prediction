@@ -227,8 +227,43 @@ All significant project changes will be documented here.
 - RMSLE as the primary selection metric.
 - Independent holdout dataset.
 
+### Day 8 – Final Model Evaluation and Explainability
+
+#### Added
+
+- Final model evaluation notebook.
+- Reusable model explainability module.
+- Reusable prediction module.
+- Independent holdout evaluation.
+- Final regression performance metrics.
+- Median-price baseline comparison.
+- Development and holdout comparison.
+- Residual and prediction error diagnostics.
+- Property price segment analysis.
+- Permutation feature importance.
+- Individual prediction sensitivity analysis.
+- Final deployment model.
+- Deployment input schema.
+- Final deployment metadata.
+- Kaggle competition predictions.
+- Kaggle submission file.
+- Fifteen analytical and validation reports.
+- Thirteen analytical visualizations.
+- Twenty automated unit tests.
+- Final evaluation documentation.
+- Professional model card.
+
+#### Preserved
+
+- Original 79-predictor schema.
+- Selected Day 7 model configuration.
+- Fold-specific learned preprocessing.
+- Independent holdout evaluation methodology.
+- RMSLE as the primary selection metric.
+
 #### Next
 
-- Independent holdout evaluation.
-- Final model explainability.
-- Final deployment model preparation.
+- Streamlit application development.
+- User input validation.
+- Interactive house price prediction.
+- Cloud deployment.

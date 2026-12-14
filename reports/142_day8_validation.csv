@@ -1,0 +1,55 @@
+ValidationCheck,Status
+Day 7 Completed,Passed
+Day 7 Holdout Reserved,Passed
+Development Rows Correct,Passed
+Holdout Rows Correct,Passed
+Original Predictors Correct,Passed
+No Dataset Overlap,Passed
+Development IDs Unique,Passed
+Holdout IDs Unique,Passed
+Target Excluded,Passed
+Identifier Excluded,Passed
+Feature Order Preserved,Passed
+Holdout Target Positive,Passed
+Holdout Target Finite,Passed
+Holdout Prediction Count,Passed
+Holdout Predictions Finite,Passed
+Holdout Predictions Nonnegative,Passed
+Holdout Metrics Finite,Passed
+Baseline Comparison Generated,Passed
+Generalization Report Generated,Passed
+Residual Report Complete,Passed
+Residual Formula Correct,Passed
+Largest Error Report Complete,Passed
+Accuracy Bands Complete,Passed
+Accuracy Bands Monotonic,Passed
+Three Price Segments,Passed
+Segment Counts Correct,Passed
+Permutation Features Complete,Passed
+Feature Importance Finite,Passed
+Feature Importance Ranking Correct,Passed
+Reference Values Complete,Passed
+Local Explanation Complete,Passed
+Full Training Rows Correct,Passed
+Full Training Schema Correct,Passed
+Full Training IDs Unique,Passed
+Deployment Model Saved,Passed
+Model Reload Successful,Passed
+Competition Rows Correct,Passed
+Competition Schema Correct,Passed
+Competition IDs Unique,Passed
+Competition IDs Independent,Passed
+Competition Predictions Finite,Passed
+Competition Predictions Positive,Passed
+Submission Shape Correct,Passed
+Submission Columns Correct,Passed
+Submission File Generated,Passed
+Analytical Reports Generated,Passed
+Prediction Files Generated,Passed
+Thirteen Visualizations Generated,Passed
+Visualization Files Exist,Passed
+Deployment Input Schema Complete,Passed
+Deployment Metadata Generated,Passed
+Evaluation Documentation Generated,Passed
+Model Card Generated,Passed
+Evaluation And Refit Distinguished,Passed

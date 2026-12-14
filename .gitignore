@@ -106,3 +106,23 @@ __pycache__/
 # Virtual environments
 .venv/
 venv/
+
+# Intermediate model artifacts
+models/day7_*.joblib
+
+# Final model retained locally until deployment packaging
+models/final_house_price_model.joblib
+
+# Generated prediction data
+data/predictions/*.csv
+
+# CatBoost temporary files
+catboost_info/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/

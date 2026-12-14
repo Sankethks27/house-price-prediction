@@ -337,7 +337,7 @@ model development.
 | 5 | Baseline Regression | Completed |
 | 6 | Advanced Regression | Completed |
 | 7 | Hyperparameter Optimization | Completed |
-| 8 | Final Model Evaluation | Pending |
+| 8 | Final Model Evaluation | Completed |
 | 9 | Application Deployment | Pending |
 | 10 | Professional Portfolio | Pending |
 
@@ -565,3 +565,64 @@ These results represent development model-selection
 performance. Independent holdout evaluation is
 reserved for Day 8.
 <!-- DAY7_END -->
+
+<!-- DAY8_START -->
+## Day 8 ? Final Model Evaluation and Explainability
+
+The selected regression model was evaluated on
+292 independent holdout observations.
+
+### Final Holdout Performance
+
+| Metric | Result |
+|---|---:|
+| Model | Tuned CatBoost Regressor |
+| MAE | $14,797.97 |
+| RMSE | $27,310.59 |
+| RMSLE | 0.1307 |
+| R? | 0.9028 |
+| MAPE | 8.71% |
+
+### Model Explainability
+
+- Permutation importance for 79 original predictors.
+- Individual prediction sensitivity analysis.
+- Residual and prediction error diagnostics.
+- Property price segment evaluation.
+
+### Deployment Preparation
+
+| Item | Count |
+|---|---:|
+| Development observations | 1168 |
+| Independent holdout observations | 292 |
+| Deployment training observations | 1460 |
+| Competition predictions | 1459 |
+| Original predictors | 79 |
+
+### Key Visualizations
+
+![Holdout Predictions](images/82_holdout_actual_vs_predicted.png)
+
+![Residual Analysis](images/84_holdout_residual_scatter.png)
+
+![Feature Importance](images/90_permutation_feature_importance.png)
+
+![Local Explanation](images/91_local_prediction_explanation.png)
+
+### Documentation
+
+[Day 8 Notebook](notebooks/08_final_model_evaluation.ipynb)
+
+[Final Model Evaluation](docs/final_model_evaluation.md)
+
+[Model Card](docs/model_card.md)
+
+### Evaluation Note
+
+The reported holdout metrics describe the selected
+model trained on the development dataset.
+
+The final deployment configuration was subsequently
+refitted using all 1,460 labeled observations.
+<!-- DAY8_END -->
