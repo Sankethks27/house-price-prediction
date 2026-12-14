@@ -1,128 +1,184 @@
-# Python virtual environments
+# ==================================================
+# Project 3 - House Price Prediction
+# Final Git Ignore Configuration
+# ==================================================
+
+
+# --------------------------------------------------
+# 1. Python virtual environments
+# --------------------------------------------------
+
 .venv/
 venv/
 env/
+ENV/
 
-# Python cache files
+
+# --------------------------------------------------
+# 2. Python cache and compiled files
+# --------------------------------------------------
+
 __pycache__/
 *.py[cod]
+*$py.class
+*.pyd
+*.so
 
-# Jupyter checkpoints
+
+# --------------------------------------------------
+# 3. Jupyter Notebook checkpoints
+# --------------------------------------------------
+
 .ipynb_checkpoints/
+.profile_default/
+ipython_config.py
 
-# IDE settings
-.vscode/
-.idea/
 
-# Raw competition datasets
+# --------------------------------------------------
+# 4. Raw and intermediate datasets
+# --------------------------------------------------
+
 data/raw/*
-!data/raw/.gitkeep
-
-# Intermediate datasets
 data/processed/*
+data/interim/*
+
+!data/raw/.gitkeep
 !data/processed/.gitkeep
+!data/interim/.gitkeep
 
-data/features/*
-!data/features/.gitkeep
 
-data/predictions/*
-!data/predictions/.gitkeep
+# --------------------------------------------------
+# 5. Machine learning model artifacts
+# --------------------------------------------------
 
-# Environment variables and credentials
-.env
-.env.*
-kaggle.json
-.streamlit/secrets.toml
+# Ignore intermediate models and experiments.
+models/intermediate/
+models/experiments/
+models/checkpoints/
 
-# Temporary files
-*.tmp
-*.log
-*.zip
+# Keep final deployment models available for Streamlit.
+!/models/**/*.joblib
+!/models/**/*.pkl
+!/models/**/*.json
 
-# Testing cache
+
+# --------------------------------------------------
+# 6. Testing and coverage files
+# --------------------------------------------------
+
 .pytest_cache/
 .coverage
+.coverage.*
 htmlcov/
+coverage.xml
+.tox/
+.nox/
+.hypothesis/
 
-# Operating system files
+
+# --------------------------------------------------
+# 7. Code quality caches
+# --------------------------------------------------
+
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+
+
+# --------------------------------------------------
+# 8. Environment variables and credentials
+# --------------------------------------------------
+
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+credentials.json
+secrets.json
+
+
+# --------------------------------------------------
+# 9. Streamlit secrets
+# --------------------------------------------------
+
+.streamlit/secrets.toml
+
+# Preserve Streamlit application configuration.
+!.streamlit/config.toml
+
+
+# --------------------------------------------------
+# 10. IDE and editor files
+# --------------------------------------------------
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+
+
+# --------------------------------------------------
+# 11. Operating system files
+# --------------------------------------------------
+
 .DS_Store
 Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
 
-# Generated feature datasets
-data/features/*.csv
 
-# Python cache
-__pycache__/
-*.pyc
+# --------------------------------------------------
+# 12. Temporary files and logs
+# --------------------------------------------------
 
-# Virtual environments
-.venv/
-venv/
+*.log
+*.tmp
+*.temp
+*.bak
+*.cache
+logs/
+tmp/
+temp/
 
-# Generated row-level predictions
-data/predictions/*.csv
 
-# Intermediate Day 5 model artifacts
-models/day5_*.joblib
+# --------------------------------------------------
+# 13. Python packaging and build artifacts
+# --------------------------------------------------
 
-# Python cache
-__pycache__/
-*.pyc
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
 
-# Virtual environments
-.venv/
-venv/
 
-# Intermediate Day 6 model artifacts
-models/day6_*.joblib
+# --------------------------------------------------
+# 14. Local archives
+# --------------------------------------------------
 
-# Generated row-level predictions
-data/predictions/*.csv
+*.zip
+*.rar
+*.7z
+*.tar.gz
 
-# CatBoost temporary files
-catboost_info/
 
-# Python cache
-__pycache__/
-*.pyc
+# ==================================================
+# IMPORTANT FILES TO KEEP IN GITHUB
+# ==================================================
 
-# Virtual environments
-.venv/
-venv/
-
-# Intermediate Day 7 model artifacts
-models/day7_*.joblib
-
-# Generated prediction data
-data/predictions/*.csv
-
-# CatBoost temporary files
-catboost_info/
-
-# Python cache
-__pycache__/
-*.pyc
-
-# Virtual environments
-.venv/
-venv/
-
-# Intermediate model artifacts
-models/day7_*.joblib
-
-# Final model retained locally until deployment packaging
-models/final_house_price_model.joblib
-
-# Generated prediction data
-data/predictions/*.csv
-
-# CatBoost temporary files
-catboost_info/
-
-# Python cache
-__pycache__/
-*.pyc
-
-# Virtual environments
-.venv/
-venv/
+# Jupyter notebooks
+# Python source code
+# Final deployment model
+# Model metadata
+# Feature schema
+# Evaluation reports
+# Visualization images
+# Streamlit application
+# Automated tests
+# Requirements files
+# README and project documentation
+# ==================================================

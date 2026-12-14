@@ -1,0 +1,13 @@
+test,status
+Home,pending
+Price Prediction,pending
+Batch Prediction,pending
+Model Performance,pending
+Model Explainability,pending
+About,pending
+Valid single prediction,pending
+Invalid input rejected,pending
+Valid batch prediction,pending
+Malformed batch rejected,pending
+CSV export,pending
+Metrics match reports,pending

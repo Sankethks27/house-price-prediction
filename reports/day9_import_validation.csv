@@ -1,0 +1,8 @@
+check,passed,output
+"import app; print(app.__file__); assert hasattr(app, '__path__')",True,"c:\Users\sanke\house-price-prediction\app\__init__.py
+"
+"from app.utils import load_deployment_resources, load_csv_report, format_currency, dataframe_to_csv, show_project_image",True,"2026-12-14 17:16:33.531 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-14 17:16:33.531 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+"
+"from src.input_validation import get_default_property, validate_property_input, validate_batch_input, property_to_dataframe",True,
+"from src.prediction import prepare_prediction_input, predict_house_prices",True,
