@@ -626,3 +626,212 @@ model trained on the development dataset.
 The final deployment configuration was subsequently
 refitted using all 1,460 labeled observations.
 <!-- DAY8_END -->
+
+---
+
+## Day 9 – Streamlit Application and Cloud Deployment
+
+### Live Application
+
+[Launch House Price Prediction Application](https://sanketh-house-price-prediction.streamlit.app/)
+
+The House Price Prediction machine learning model has been deployed
+as an interactive web application using Streamlit Community Cloud.
+
+The application provides a user-friendly interface for estimating
+residential property prices using the trained regression model.
+
+### Application Features
+
+- Individual house price prediction.
+- Batch house price prediction using CSV files.
+- Dynamic inputs for all 79 original predictors.
+- Basic and advanced property settings.
+- Automated data preprocessing.
+- Independent holdout model performance metrics.
+- Model explainability and feature importance visualizations.
+- Downloadable prediction results.
+- Input validation and error handling.
+- Cloud-based application accessibility.
+
+### Application Pages
+
+| Page | Description |
+|---|---|
+| Home | Project overview and application introduction |
+| Price Prediction | Predict the price of an individual property |
+| Batch Prediction | Generate predictions for multiple properties |
+| Model Performance | View regression evaluation metrics |
+| Model Explainability | Understand important prediction features |
+| About | Project information and methodology |
+
+### Deployment Information
+
+| Attribute | Value |
+|---|---|
+| Project | House Price Prediction |
+| Machine Learning Task | Supervised Regression |
+| Programming Language | Python |
+| Framework | Streamlit |
+| Platform | Streamlit Community Cloud |
+| Model | Final selected regression model |
+| Input Features | 79 |
+| Application Pages | 6 |
+| Prediction Types | Individual and Batch |
+| Model Storage | Serialized deployment artifact |
+| Deployment Branch | main |
+| Application Entry Point | app/app.py |
+| Automated Tests | Passed |
+| Cloud Deployment | Recorded as successful |
+| Deployment Date | December 14, 2026 |
+
+### Application Architecture
+
+```text
+User Input / CSV Upload
+          |
+          v
+Streamlit Application
+          |
+          v
+Input Validation
+          |
+          v
+Data Preprocessing
+          |
+          v
+Trained Regression Model
+          |
+          v
+House Price Prediction
+          |
+          v
+Results and CSV Download
+```
+
+### Application Screenshots
+
+#### 1. Application Home
+
+![Application Home](images/94_application_home.png)
+
+#### 2. House Price Prediction
+
+![Price Prediction](images/96_application_prediction_result.png)
+
+#### 3. Model Performance
+
+![Model Performance](images/98_application_model_performance.png)
+
+#### 4. Model Explainability
+
+![Model Explainability](images/99_application_explainability.png)
+
+#### 5. Streamlit Cloud Deployment
+
+![Cloud Deployment](images/101_streamlit_cloud_deployment.png)
+
+### Run the Application Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Sankethks27/house-price-prediction.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd house-price-prediction
+```
+
+Create a virtual environment:
+
+```bash
+python -m venv .venv
+```
+
+Activate the virtual environment on Windows:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Install the required dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+python -m pip install -r app/requirements.txt
+```
+
+Launch the Streamlit application:
+
+```bash
+python -m streamlit run app/app.py
+```
+
+Open the application in your browser:
+
+```text
+http://localhost:8501
+```
+
+### Automated Testing
+
+Install the testing dependency:
+
+```bash
+python -m pip install pytest
+```
+
+Execute the automated tests:
+
+```bash
+python -m pytest -v tests
+```
+
+The testing process helps ensure the reliability of the
+application, prediction pipeline and input validation modules.
+
+### Deployment Documentation
+
+| File | Description |
+|---|---|
+| notebooks/09_application_deployment.ipynb | Application deployment notebook |
+| app/app.py | Main Streamlit application |
+| app/utils.py | Reusable application utilities |
+| app/requirements.txt | Cloud deployment dependencies |
+| src/input_validation.py | Property input validation |
+| src/prediction.py | Reusable prediction functions |
+| reports/day9_import_validation.csv | Import validation results |
+| reports/day9_application_acceptance.csv | Manual acceptance testing results |
+| reports/day9_deployment_summary.json | Deployment validation summary |
+| reports/day9_cloud_deployment.json | Cloud deployment evidence |
+
+### Skills Demonstrated
+
+- End-to-end machine learning deployment
+- Streamlit application development
+- Regression model integration
+- Model serialization and deserialization
+- Reusable Python modules
+- Input validation and exception handling
+- Automated software testing
+- Dependency management
+- Git and GitHub version control
+- Cloud deployment
+- Technical documentation
+
+### Day 9 Summary
+
+Day 9 focused on transforming the trained machine learning
+model into an interactive house price prediction application.
+
+The application integrates data preprocessing, regression
+prediction, model evaluation and explainability into a
+single interface.
+
+The project demonstrates the transition from machine learning
+experimentation to a cloud-deployed application.
+
+---
