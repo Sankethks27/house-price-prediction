@@ -1,0 +1,11 @@
+Notebook,Total_Cells,Markdown_Cells,Code_Cells,Commented_Code_Cells,Syntax_Errors,Skipped_Syntax_Checks,Readable
+01_data_understanding.ipynb,44,13,31,31,0,0,True
+02_data_cleaning.ipynb,56,16,40,8,0,0,True
+03_exploratory_data_analysis.ipynb,64,17,47,47,0,0,True
+04_feature_engineering.ipynb,44,10,34,3,0,0,True
+05_baseline_regression.ipynb,45,11,34,34,0,0,True
+06_advanced_regression.ipynb,41,10,31,31,0,0,True
+07_hyperparameter_tuning.ipynb,53,13,40,1,0,0,True
+08_final_model_evaluation.ipynb,58,13,45,45,0,0,True
+09_application_deployment.ipynb,27,13,14,9,0,0,True
+10_project_completion.ipynb,11,6,5,5,0,0,True

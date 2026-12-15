@@ -1,0 +1,99 @@
+[1m============================= test session starts =============================[0m
+platform win32 -- Python 3.14.3, pytest-9.2.0, pluggy-1.7.0 -- c:\Users\sanke\house-price-prediction\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\sanke\house-price-prediction
+plugins: anyio-4.16.0, platformdirs-4.14.10
+[1mcollecting ... [0mcollected 88 items
+
+tests/test_advanced_models.py::TestAdvancedModels::test_all_pipelines_cloneable 
+tests/test_advanced_models.py::TestAdvancedModels::test_all_pipelines_cloneable [32mPASSED[0m[32m [  1%][0m
+tests/test_advanced_models.py::TestAdvancedModels::test_catboost [32mPASSED[0m[32m  [  2%][0m
+tests/test_advanced_models.py::TestAdvancedModels::test_dense_conversion [32mPASSED[0m[32m [  3%][0m
+tests/test_advanced_models.py::TestAdvancedModels::test_extra_trees [32mPASSED[0m[32m [  4%][0m
+tests/test_advanced_models.py::TestAdvancedModels::test_gradient_boosting [32mPASSED[0m[32m [  5%][0m
+tests/test_advanced_models.py::TestAdvancedModels::test_hist_gradient_boosting [32mPASSED[0m[32m [  6%][0m
+tests/test_advanced_models.py::TestAdvancedModels::test_lightgbm [32mPASSED[0m[32m  [  7%][0m
+tests/test_advanced_models.py::TestAdvancedModels::test_log_target_pipeline [32mPASSED[0m[32m [  9%][0m
+tests/test_advanced_models.py::TestAdvancedModels::test_model_count [32mPASSED[0m[32m [ 10%][0m
+tests/test_advanced_models.py::TestAdvancedModels::test_random_forest [32mPASSED[0m[32m [ 11%][0m
+tests/test_advanced_models.py::TestAdvancedModels::test_sparse_conversion [32mPASSED[0m[32m [ 12%][0m
+tests/test_advanced_models.py::TestAdvancedModels::test_xgboost [32mPASSED[0m[32m   [ 13%][0m
+tests/test_application.py::TestApplication::test_about_page [32mPASSED[0m[32m       [ 14%][0m
+tests/test_application.py::TestApplication::test_batch_page [32mPASSED[0m[32m       [ 15%][0m
+tests/test_application.py::TestApplication::test_explainability_page [32mPASSED[0m[32m [ 17%][0m
+tests/test_application.py::TestApplication::test_home_page [32mPASSED[0m[32m        [ 18%][0m
+tests/test_application.py::TestApplication::test_performance_page [32mPASSED[0m[32m [ 19%][0m
+tests/test_application.py::TestApplication::test_prediction_page [32mPASSED[0m[32m  [ 20%][0m
+tests/test_ensemble_models.py::TestEnsembleModels::test_better_model_receives_higher_weight [32mPASSED[0m[32m [ 21%][0m
+tests/test_ensemble_models.py::TestEnsembleModels::test_ensemble_prediction [32mPASSED[0m[32m [ 22%][0m
+tests/test_ensemble_models.py::TestEnsembleModels::test_equal_errors_equal_weights [32mPASSED[0m[32m [ 23%][0m
+tests/test_ensemble_models.py::TestEnsembleModels::test_estimator_names_unique [32mPASSED[0m[32m [ 25%][0m
+tests/test_ensemble_models.py::TestEnsembleModels::test_invalid_error [32mPASSED[0m[32m [ 26%][0m
+tests/test_ensemble_models.py::TestEnsembleModels::test_nonfinite_error [32mPASSED[0m[32m [ 27%][0m
+tests/test_ensemble_models.py::TestEnsembleModels::test_stacking_type [32mPASSED[0m[32m [ 28%][0m
+tests/test_ensemble_models.py::TestEnsembleModels::test_voting_type [32mPASSED[0m[32m [ 29%][0m
+tests/test_ensemble_models.py::TestEnsembleModels::test_weight_normalization [32mPASSED[0m[32m [ 30%][0m
+tests/test_ensemble_models.py::TestEnsembleModels::test_weighted_voting [32mPASSED[0m[32m [ 31%][0m
+tests/test_feature_engineering.py::TestFeatureEngineering::test_absent_amenity_quality [32mPASSED[0m[32m [ 32%][0m
+tests/test_feature_engineering.py::TestFeatureEngineering::test_engineered_feature_count [32mPASSED[0m[32m [ 34%][0m
+tests/test_feature_engineering.py::TestFeatureEngineering::test_garage_indicator [32mPASSED[0m[32m [ 35%][0m
+tests/test_feature_engineering.py::TestFeatureEngineering::test_house_age [32mPASSED[0m[32m [ 36%][0m
+tests/test_feature_engineering.py::TestFeatureEngineering::test_original_data_preserved [32mPASSED[0m[32m [ 37%][0m
+tests/test_feature_engineering.py::TestFeatureEngineering::test_quality_encoding [32mPASSED[0m[32m [ 38%][0m
+tests/test_feature_engineering.py::TestFeatureEngineering::test_skewness_transformer [32mPASSED[0m[32m [ 39%][0m
+tests/test_feature_engineering.py::TestFeatureEngineering::test_total_bathrooms [32mPASSED[0m[32m [ 40%][0m
+tests/test_feature_engineering.py::TestFeatureEngineering::test_total_square_feet [32mPASSED[0m[32m [ 42%][0m
+tests/test_feature_engineering.py::TestFeatureEngineering::test_unknown_quality_category [32mPASSED[0m[32m [ 43%][0m
+tests/test_hyperparameter_tuning.py::TestHyperparameterTuning::test_grid_search_type [32mPASSED[0m[32m [ 44%][0m
+tests/test_hyperparameter_tuning.py::TestHyperparameterTuning::test_nested_pipeline_parameters [32mPASSED[0m[32m [ 45%][0m
+tests/test_hyperparameter_tuning.py::TestHyperparameterTuning::test_perfect_prediction_rmsle [32mPASSED[0m[32m [ 46%][0m
+tests/test_hyperparameter_tuning.py::TestHyperparameterTuning::test_positive_prediction_error [32mPASSED[0m[32m [ 47%][0m
+tests/test_hyperparameter_tuning.py::TestHyperparameterTuning::test_randomized_search_budget [32mPASSED[0m[32m [ 48%][0m
+tests/test_hyperparameter_tuning.py::TestHyperparameterTuning::test_randomized_search_execution [32mPASSED[0m[32m [ 50%][0m
+tests/test_hyperparameter_tuning.py::TestHyperparameterTuning::test_randomized_search_type [32mPASSED[0m[32m [ 51%][0m
+tests/test_hyperparameter_tuning.py::TestHyperparameterTuning::test_refinement_grid [32mPASSED[0m[32m [ 52%][0m
+tests/test_hyperparameter_tuning.py::TestHyperparameterTuning::test_search_spaces_available [32mPASSED[0m[32m [ 53%][0m
+tests/test_hyperparameter_tuning.py::TestHyperparameterTuning::test_standard_pipeline_parameters [32mPASSED[0m[32m [ 54%][0m
+tests/test_input_validation.py::TestInputValidation::test_dataframe_conversion [32mPASSED[0m[32m [ 55%][0m
+tests/test_input_validation.py::TestInputValidation::test_default_property [32mPASSED[0m[32m [ 56%][0m
+tests/test_input_validation.py::TestInputValidation::test_empty_batch [32mPASSED[0m[32m [ 57%][0m
+tests/test_input_validation.py::TestInputValidation::test_infinite_number [32mPASSED[0m[32m [ 59%][0m
+tests/test_input_validation.py::TestInputValidation::test_invalid_category [32mPASSED[0m[32m [ 60%][0m
+tests/test_input_validation.py::TestInputValidation::test_invalid_number [32mPASSED[0m[32m [ 61%][0m
+tests/test_input_validation.py::TestInputValidation::test_missing_feature [32mPASSED[0m[32m [ 62%][0m
+tests/test_input_validation.py::TestInputValidation::test_out_of_range_number [32mPASSED[0m[32m [ 63%][0m
+tests/test_input_validation.py::TestInputValidation::test_valid_batch [32mPASSED[0m[32m [ 64%][0m
+tests/test_input_validation.py::TestInputValidation::test_valid_property [32mPASSED[0m[32m [ 65%][0m
+tests/test_model_explainability.py::TestModelExplainability::test_invalid_actual_price [32mPASSED[0m[32m [ 67%][0m
+tests/test_model_explainability.py::TestModelExplainability::test_invalid_local_property_count [32mPASSED[0m[32m [ 68%][0m
+tests/test_model_explainability.py::TestModelExplainability::test_local_explanation [32mPASSED[0m[32m [ 69%][0m
+tests/test_model_explainability.py::TestModelExplainability::test_percentage_error [32mPASSED[0m[32m [ 70%][0m
+tests/test_model_explainability.py::TestModelExplainability::test_perfect_prediction_residual [32mPASSED[0m[32m [ 71%][0m
+tests/test_model_explainability.py::TestModelExplainability::test_permutation_feature_count [32mPASSED[0m[32m [ 72%][0m
+tests/test_model_explainability.py::TestModelExplainability::test_permutation_ranking [32mPASSED[0m[32m [ 73%][0m
+tests/test_model_explainability.py::TestModelExplainability::test_price_segments [32mPASSED[0m[32m [ 75%][0m
+tests/test_model_explainability.py::TestModelExplainability::test_residual_formula [32mPASSED[0m[32m [ 76%][0m
+tests/test_model_explainability.py::TestModelExplainability::test_residual_shape_mismatch [32mPASSED[0m[32m [ 77%][0m
+tests/test_model_training.py::TestModelTraining::test_cross_validation_predictions [32mPASSED[0m[32m [ 78%][0m
+tests/test_model_training.py::TestModelTraining::test_dummy_model [32mPASSED[0m[32m [ 79%][0m
+tests/test_model_training.py::TestModelTraining::test_infinite_predictions [32mPASSED[0m[32m [ 80%][0m
+tests/test_model_training.py::TestModelTraining::test_invalid_predictions [32mPASSED[0m[32m [ 81%][0m
+tests/test_model_training.py::TestModelTraining::test_log_target_pipeline [32mPASSED[0m[32m [ 82%][0m
+tests/test_model_training.py::TestModelTraining::test_metric_calculation [32mPASSED[0m[32m [ 84%][0m
+tests/test_model_training.py::TestModelTraining::test_model_count [32mPASSED[0m[32m [ 85%][0m
+tests/test_model_training.py::TestModelTraining::test_negative_prediction_handling [32mPASSED[0m[32m [ 86%][0m
+tests/test_model_training.py::TestModelTraining::test_original_target_pipeline [32mPASSED[0m[32m [ 87%][0m
+tests/test_model_training.py::TestModelTraining::test_perfect_predictions [32mPASSED[0m[32m [ 88%][0m
+tests/test_prediction.py::TestPrediction::test_feature_order [32mPASSED[0m[32m      [ 89%][0m
+tests/test_prediction.py::TestPrediction::test_missing_feature [32mPASSED[0m[32m    [ 90%][0m
+tests/test_prediction.py::TestPrediction::test_positive_predictions [32mPASSED[0m[32m [ 92%][0m
+tests/test_prediction.py::TestPrediction::test_prediction_count [32mPASSED[0m[32m   [ 93%][0m
+tests/test_prediction.py::TestPrediction::test_prepare_numerical_input [32mPASSED[0m[32m [ 94%][0m
+tests/test_prediction.py::TestPrediction::test_submission_columns [32mPASSED[0m[32m [ 95%][0m
+tests/test_prediction.py::TestPrediction::test_submission_duplicate_ids [32mPASSED[0m[32m [ 96%][0m
+tests/test_prediction.py::TestPrediction::test_submission_invalid_price [32mPASSED[0m[32m [ 97%][0m
+tests/test_prediction.py::TestPrediction::test_submission_nonfinite_prediction [32mPASSED[0m[32m [ 98%][0m
+tests/test_prediction.py::TestPrediction::test_valid_schema [32mPASSED[0m[32m       [100%][0m
+
+[32m=================== [32m[1m88 passed[0m, [32m[1m7 subtests passed[0m[32m in 17.23s[0m[32m ====================[0m
+

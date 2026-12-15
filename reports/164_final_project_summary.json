@@ -1,0 +1,55 @@
+{
+    "project": "House Price Prediction",
+    "project_number": 3,
+    "author": "Sanketh",
+    "project_version": "1.0.0",
+    "generated_at_utc": "2026-12-15T07:19:14.904023+00:00",
+    "machine_learning_task": "Regression",
+    "python_version": "3.14.3",
+    "validation": {
+        "total_checks": 13,
+        "passed_checks": 13,
+        "completion_percentage": 100.0,
+        "checks": {
+            "Project Structure": true,
+            "Notebook Readability": true,
+            "Notebook Syntax": true,
+            "Model Metadata": true,
+            "Performance Report": true,
+            "Cloud Deployment": true,
+            "Manual Acceptance": true,
+            "Automated Tests": true,
+            "Dependencies": true,
+            "Documentation": true,
+            "Ten Notebooks Available": true,
+            "Notebook Markdown": true,
+            "Notebook Code": true
+        }
+    },
+    "model": {
+        "metadata_file": "reports/141_final_deployment_metadata.json",
+        "performance_report": "reports/158_final_model_performance.csv"
+    },
+    "deployment": {
+        "framework": "Streamlit",
+        "platform": "Streamlit Community Cloud",
+        "application_url": "https://sanketh-house-price-prediction.streamlit.app/",
+        "cloud_verified": true,
+        "verified_at": "2026-12-14T12:16:41.397080+00:00"
+    },
+    "testing": {
+        "automated_tests_passed": true,
+        "manual_tests_total": 12,
+        "manual_tests_passed": 12
+    },
+    "deliverables": {
+        "Notebooks": 10,
+        "Reports": 160,
+        "Visualizations": 104,
+        "Model Artifacts": 15,
+        "Source Files": 12,
+        "Test Files": 9,
+        "Documentation": 15
+    },
+    "status": "Completed"
+}

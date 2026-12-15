@@ -1,0 +1,15 @@
+Component,Exists,Status
+app/app.py,True,Passed
+app/utils.py,True,Passed
+app/requirements.txt,True,Passed
+src/input_validation.py,True,Passed
+src/prediction.py,True,Passed
+notebooks/09_application_deployment.ipynb,True,Passed
+notebooks/10_project_completion.ipynb,True,Passed
+reports/day9_deployment_summary.json,True,Passed
+reports/day9_cloud_deployment.json,True,Passed
+models,True,Passed
+tests,True,Passed
+README.md,True,Passed
+.gitignore,True,Passed
+requirements.txt,True,Passed
